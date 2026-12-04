@@ -33,7 +33,7 @@ require (
 	github.com/go-openapi/validate v1.0.3
 	github.com/go-sql-driver/mysql v1.10.2
 	github.com/gophercloud/gophercloud/v2 v2.16.0
-	github.com/gophercloud/utils/v2 v2.0.0-20260922174841-b4759ea0529b
+	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/iancoleman/strcase v0.3.0
 	github.com/jackc/pgerrcode v0.0.0-20250907135507-afb5586c32a6
