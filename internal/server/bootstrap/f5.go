@@ -50,8 +50,8 @@ func UpsertF5Datacenters(db *sqlx.DB, f5DCs []config.F5Datacenter) {
 				admin_state_up = TRUE,
 				project_id = '-',
 				updated_at = NOW()
-			WHERE 
-				id = (SELECT id FROM datacenter WHERE provider = 'f5' AND name = :name)
+			WHERE
+				id IN (SELECT id FROM datacenter WHERE provider = 'f5' AND name = :name)
 		`)
 		if err != nil {
 			return err
@@ -67,8 +67,6 @@ func UpsertF5Datacenters(db *sqlx.DB, f5DCs []config.F5Datacenter) {
 				if _, err := insertStmt.Exec(f5DC); err != nil {
 					return err
 				}
-			} else if err != nil {
-				return err
 			}
 		}
 
