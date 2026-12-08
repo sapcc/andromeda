@@ -201,6 +201,40 @@ MEMBERLOOP:
 	provRequests = append(provRequests,
 		driver.GetProvisioningStatusRequest(domain.Id, "DOMAIN", models.DomainProvisioningStatusACTIVE))
 
+	// For geographic properties, every datacenter referenced by the geomap must have an enabled
+	// traffic target or Akamai rejects the property update. If any geomap datacenter has no
+	// traffic targets yet (empty pool), skip the update silently — the domain stays in
+	// PENDING_UPDATE and will be retried once all pools have members.
+	if geographic {
+		geomap, err := s.GetGeomap(domain.GetGeomapId())
+		if err != nil {
+			return nil, fmt.Errorf("failed fetching geomap %s for domain %s: %w", domain.GetGeomapId(), domain.Id, err)
+		}
+		allDatacenterUUIDs := make(map[string]struct{}, len(geomap.Assignment)+1)
+		allDatacenterUUIDs[geomap.GetDefaultDatacenter()] = struct{}{}
+		for _, a := range geomap.GetAssignment() {
+			allDatacenterUUIDs[a.GetDatacenter()] = struct{}{}
+		}
+		trafficTargetByDC := make(map[int]struct{}, len(property.TrafficTargets))
+		for _, tt := range property.TrafficTargets {
+			trafficTargetByDC[tt.DatacenterID] = struct{}{}
+		}
+		for dcUUID := range allDatacenterUUIDs {
+			dcID, err := s.GetDatacenterMeta(dcUUID, nil)
+			if err != nil {
+				log.WithField("datacenterUUID", dcUUID).WithError(err).Warn("Geomap datacenter not yet synced to Akamai, skipping domain update")
+				return provRequests[:len(provRequests)-1], nil // drop the ACTIVE status update
+			}
+			if _, ok := trafficTargetByDC[dcID]; !ok {
+				log.WithFields(log.Fields{
+					"domainID":       domain.Id,
+					"datacenterUUID": dcUUID,
+				}).Info("Skipping geographic domain sync: geomap datacenter has no traffic targets yet")
+				return provRequests[:len(provRequests)-1], nil // drop the ACTIVE status update
+			}
+		}
+	}
+
 	// Pre-Validation
 	if len(property.TrafficTargets) == 0 {
 		// Need traffictargets with datacenters before posting
