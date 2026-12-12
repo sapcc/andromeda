@@ -23,14 +23,14 @@ require (
 	github.com/f5devcentral/go-bigip v0.0.0-20260303071915-79fc4d8a2250
 	github.com/getsentry/sentry-go v0.20.0
 	github.com/go-openapi/errors v0.22.9
-	github.com/go-openapi/loads v0.25.4
-	github.com/go-openapi/runtime v0.33.5
+	github.com/go-openapi/loads v0.25.5
+	github.com/go-openapi/runtime v0.33.6
 	github.com/go-openapi/spec v1.0.2
 	github.com/go-openapi/strfmt v0.27.5
 	github.com/go-openapi/swag v0.29.3
 	github.com/go-openapi/swag/conv v0.29.3
 	github.com/go-openapi/swag/mangling v0.29.3
-	github.com/go-openapi/validate v1.0.3
+	github.com/go-openapi/validate v1.0.4
 	github.com/go-sql-driver/mysql v1.10.2
 	github.com/gophercloud/gophercloud/v2 v2.16.0
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
@@ -123,11 +123,11 @@ require (
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1 // indirect
 	github.com/ztrue/tracerr v0.3.0 // indirect
-	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
-	go.opentelemetry.io/otel v1.47.0 // indirect
-	go.opentelemetry.io/otel/log v1.47.0 // indirect
-	go.opentelemetry.io/otel/metric v1.47.0 // indirect
-	go.opentelemetry.io/otel/trace v1.47.0 // indirect
+	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
+	go.opentelemetry.io/otel v1.48.0 // indirect
+	go.opentelemetry.io/otel/log v1.48.0 // indirect
+	go.opentelemetry.io/otel/metric v1.48.0 // indirect
+	go.opentelemetry.io/otel/trace v1.48.0 // indirect
 	go.uber.org/ratelimit v0.3.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
