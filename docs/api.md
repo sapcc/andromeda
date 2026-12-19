@@ -61,7 +61,7 @@ Administrative API
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
 | DELETE | /v1/quotas/{project_id} | [delete quotas project ID](#delete-quotas-project-id) | Reset all Quota of a project |
-| GET | /v1/cidr-blocks | [get cidr blocks](#get-cidr-blocks) | List CIDR blocks of a service |
+| GET | /v1/cidr-blocks | [get CIDR blocks](#get-cidr-blocks) | List CIDR blocks of a service |
 | GET | /v1/quotas | [get quotas](#get-quotas) | List Quotas |
 | GET | /v1/quotas/defaults | [get quotas defaults](#get-quotas-defaults) | Show Quota Defaults |
 | GET | /v1/quotas/{project_id} | [get quotas project ID](#get-quotas-project-id) | Show Quota detail |
@@ -490,7 +490,7 @@ Unexpected Error
 
 [Error](#error)
 
-### <span id="get-cidr-blocks"></span> List CIDR blocks of a service (*GetCidrBlocks*)
+### <span id="get-cidr-blocks"></span> List CIDR blocks of a service (*GetCIDRBlocks*)
 
 ```
 GET /v1/cidr-blocks
@@ -562,7 +562,7 @@ Status: OK
    
   
 
-[GetDatacentersOKBody](#get-datacenters-o-k-body)
+[GetDatacentersOKBody](#get-datacenters-ok-body)
 
 ##### <span id="get-datacenters-400"></span> 400 - Bad request
 Status: Bad Request
@@ -584,7 +584,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-datacenters-o-k-body"></span> GetDatacentersOKBody**
+**<span id="get-datacenters-ok-body"></span> GetDatacentersOKBody**
 
 
   
@@ -629,7 +629,7 @@ Status: OK
    
   
 
-[GetDatacentersDatacenterIDOKBody](#get-datacenters-datacenter-id-o-k-body)
+[GetDatacentersDatacenterIDOKBody](#get-datacenters-datacenter-idok-body)
 
 ##### <span id="get-datacenters-datacenter-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -651,7 +651,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-datacenters-datacenter-id-o-k-body"></span> GetDatacentersDatacenterIDOKBody**
+**<span id="get-datacenters-datacenter-idok-body"></span> GetDatacentersDatacenterIDOKBody**
 
 
   
@@ -699,7 +699,7 @@ Status: OK
    
   
 
-[GetDomainsOKBody](#get-domains-o-k-body)
+[GetDomainsOKBody](#get-domains-ok-body)
 
 ##### <span id="get-domains-400"></span> 400 - Bad request
 Status: Bad Request
@@ -721,7 +721,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-domains-o-k-body"></span> GetDomainsOKBody**
+**<span id="get-domains-ok-body"></span> GetDomainsOKBody**
 
 
   
@@ -766,7 +766,7 @@ Status: OK
    
   
 
-[GetDomainsDomainIDOKBody](#get-domains-domain-id-o-k-body)
+[GetDomainsDomainIDOKBody](#get-domains-domain-idok-body)
 
 ##### <span id="get-domains-domain-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -788,7 +788,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-domains-domain-id-o-k-body"></span> GetDomainsDomainIDOKBody**
+**<span id="get-domains-domain-idok-body"></span> GetDomainsDomainIDOKBody**
 
 
   
@@ -837,7 +837,7 @@ Status: OK
    
   
 
-[GetGeomapsOKBody](#get-geomaps-o-k-body)
+[GetGeomapsOKBody](#get-geomaps-ok-body)
 
 ##### <span id="get-geomaps-400"></span> 400 - Bad request
 Status: Bad Request
@@ -859,7 +859,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-geomaps-o-k-body"></span> GetGeomapsOKBody**
+**<span id="get-geomaps-ok-body"></span> GetGeomapsOKBody**
 
 
   
@@ -904,7 +904,7 @@ Status: OK
    
   
 
-[GetGeomapsGeomapIDOKBody](#get-geomaps-geomap-id-o-k-body)
+[GetGeomapsGeomapIDOKBody](#get-geomaps-geomap-idok-body)
 
 ##### <span id="get-geomaps-geomap-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -926,7 +926,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-geomaps-geomap-id-o-k-body"></span> GetGeomapsGeomapIDOKBody**
+**<span id="get-geomaps-geomap-idok-body"></span> GetGeomapsGeomapIDOKBody**
 
 
   
@@ -974,7 +974,7 @@ Status: OK
    
   
 
-[GetMembersOKBody](#get-members-o-k-body)
+[GetMembersOKBody](#get-members-ok-body)
 
 ##### <span id="get-members-400"></span> 400 - Bad request
 Status: Bad Request
@@ -996,7 +996,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-members-o-k-body"></span> GetMembersOKBody**
+**<span id="get-members-ok-body"></span> GetMembersOKBody**
 
 
   
@@ -1041,7 +1041,7 @@ Status: OK
    
   
 
-[GetMembersMemberIDOKBody](#get-members-member-id-o-k-body)
+[GetMembersMemberIDOKBody](#get-members-member-idok-body)
 
 ##### <span id="get-members-member-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -1063,7 +1063,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-members-member-id-o-k-body"></span> GetMembersMemberIDOKBody**
+**<span id="get-members-member-idok-body"></span> GetMembersMemberIDOKBody**
 
 
   
@@ -1111,7 +1111,7 @@ Status: OK
    
   
 
-[GetMonitorsOKBody](#get-monitors-o-k-body)
+[GetMonitorsOKBody](#get-monitors-ok-body)
 
 ##### <span id="get-monitors-400"></span> 400 - Bad request
 Status: Bad Request
@@ -1133,7 +1133,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-monitors-o-k-body"></span> GetMonitorsOKBody**
+**<span id="get-monitors-ok-body"></span> GetMonitorsOKBody**
 
 
   
@@ -1178,7 +1178,7 @@ Status: OK
    
   
 
-[GetMonitorsMonitorIDOKBody](#get-monitors-monitor-id-o-k-body)
+[GetMonitorsMonitorIDOKBody](#get-monitors-monitor-idok-body)
 
 ##### <span id="get-monitors-monitor-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -1200,7 +1200,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-monitors-monitor-id-o-k-body"></span> GetMonitorsMonitorIDOKBody**
+**<span id="get-monitors-monitor-idok-body"></span> GetMonitorsMonitorIDOKBody**
 
 
   
@@ -1249,7 +1249,7 @@ Status: OK
    
   
 
-[GetPoolsOKBody](#get-pools-o-k-body)
+[GetPoolsOKBody](#get-pools-ok-body)
 
 ##### <span id="get-pools-400"></span> 400 - Bad request
 Status: Bad Request
@@ -1271,7 +1271,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-pools-o-k-body"></span> GetPoolsOKBody**
+**<span id="get-pools-ok-body"></span> GetPoolsOKBody**
 
 
   
@@ -1316,7 +1316,7 @@ Status: OK
    
   
 
-[GetPoolsPoolIDOKBody](#get-pools-pool-id-o-k-body)
+[GetPoolsPoolIDOKBody](#get-pools-pool-idok-body)
 
 ##### <span id="get-pools-pool-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -1338,7 +1338,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-pools-pool-id-o-k-body"></span> GetPoolsPoolIDOKBody**
+**<span id="get-pools-pool-idok-body"></span> GetPoolsPoolIDOKBody**
 
 
   
@@ -1381,7 +1381,7 @@ Status: OK
    
   
 
-[GetQuotasOKBody](#get-quotas-o-k-body)
+[GetQuotasOKBody](#get-quotas-ok-body)
 
 ##### <span id="get-quotas-default"></span> Default Response
 Unexpected Error
@@ -1394,7 +1394,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-quotas-o-k-body"></span> GetQuotasOKBody**
+**<span id="get-quotas-ok-body"></span> GetQuotasOKBody**
 
 
   
@@ -1405,11 +1405,11 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quotas | [][GetQuotasOKBodyQuotasItems0](#get-quotas-o-k-body-quotas-items0)| `[]*GetQuotasOKBodyQuotasItems0` |  | |  |  |
+| quotas | [][GetQuotasOKBodyQuotasItems0](#get-quotas-ok-body-quotas-items0)| `[]*GetQuotasOKBodyQuotasItems0` |  | |  |  |
 
 
 
-**<span id="get-quotas-o-k-body-quotas-items0"></span> GetQuotasOKBodyQuotasItems0**
+**<span id="get-quotas-ok-body-quotas-items0"></span> GetQuotasOKBodyQuotasItems0**
 
 
   
@@ -1450,7 +1450,7 @@ Status: OK
    
   
 
-[GetQuotasDefaultsOKBody](#get-quotas-defaults-o-k-body)
+[GetQuotasDefaultsOKBody](#get-quotas-defaults-ok-body)
 
 ##### <span id="get-quotas-defaults-default"></span> Default Response
 Unexpected Error
@@ -1463,7 +1463,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-quotas-defaults-o-k-body"></span> GetQuotasDefaultsOKBody**
+**<span id="get-quotas-defaults-ok-body"></span> GetQuotasDefaultsOKBody**
 
 
   
@@ -1507,7 +1507,7 @@ Status: OK
    
   
 
-[GetQuotasProjectIDOKBody](#get-quotas-project-id-o-k-body)
+[GetQuotasProjectIDOKBody](#get-quotas-project-idok-body)
 
 ##### <span id="get-quotas-project-id-404"></span> 404 - Not Found
 Status: Not Found
@@ -1529,7 +1529,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-quotas-project-id-o-k-body"></span> GetQuotasProjectIDOKBody**
+**<span id="get-quotas-project-idok-body"></span> GetQuotasProjectIDOKBody**
 
 
   
@@ -1540,7 +1540,7 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quota | [](#)| `` |  | |  |  |
+| quota | [Empty](#empty)| `Empty` |  | |  |  |
 
 
 
@@ -1566,7 +1566,7 @@ Status: OK
    
   
 
-[GetServicesOKBody](#get-services-o-k-body)
+[GetServicesOKBody](#get-services-ok-body)
 
 ##### <span id="get-services-default"></span> Default Response
 Unexpected Error
@@ -1579,7 +1579,7 @@ Unexpected Error
 
 ###### Inlined models
 
-**<span id="get-services-o-k-body"></span> GetServicesOKBody**
+**<span id="get-services-ok-body"></span> GetServicesOKBody**
 
 
   
