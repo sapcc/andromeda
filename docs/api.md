@@ -19,27 +19,27 @@ Platform agnostic GSLB frontend
 
 ## Tags
 
-  ### <span id="tag-domains"></span>Domains
+  ### Domains
 
 Domains are the highest level of entities defining DNS endpoints to be load balanced.
 
-  ### <span id="tag-pools"></span>Pools
+  ### Pools
 
 Pools are logical collections of datacenters hosting target applications.
 
-  ### <span id="tag-datacenters"></span>Datacenters
+  ### Datacenters
 
 Datacenter are collections of Members that share the same geographical location.
 
-  ### <span id="tag-members"></span>Members
+  ### Members
 
 Members are IP/Port endpoints of the applications to be load balanced.
 
-  ### <span id="tag-monitors"></span>Monitors
+  ### Monitors
 
 Monitors are health checks that influce load balancing decisions.
 
-  ### <span id="tag-administrative"></span>Administrative
+  ### Administrative
 
 Administrative API
 
@@ -60,14 +60,14 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/quotas/{project_id} | [delete quotas project ID](#delete-quotas-project-id) | Reset all Quota of a project |
-| GET | /v1/cidr-blocks | [get cidr blocks](#get-cidr-blocks) | List CIDR blocks of a service |
-| GET | /v1/quotas | [get quotas](#get-quotas) | List Quotas |
-| GET | /v1/quotas/defaults | [get quotas defaults](#get-quotas-defaults) | Show Quota Defaults |
-| GET | /v1/quotas/{project_id} | [get quotas project ID](#get-quotas-project-id) | Show Quota detail |
-| GET | /v1/services | [get services](#get-services) | List Services |
-| POST | /v1/sync | [post sync](#post-sync) | Enqueue a full sync |
-| PUT | /v1/quotas/{project_id} | [put quotas project ID](#put-quotas-project-id) | Update Quota |
+| DELETE | /v1/quotas/{project_id} | [delete quotas project ID](#operation-deletequotasprojectid) | Reset all Quota of a project |
+| GET | /v1/cidr-blocks | [get CIDR blocks](#operation-getcidrblocks) | List CIDR blocks of a service |
+| GET | /v1/quotas | [get quotas](#operation-getquotas) | List Quotas |
+| GET | /v1/quotas/defaults | [get quotas defaults](#operation-getquotasdefaults) | Show Quota Defaults |
+| GET | /v1/quotas/{project_id} | [get quotas project ID](#operation-getquotasprojectid) | Show Quota detail |
+| GET | /v1/services | [get services](#operation-getservices) | List Services |
+| POST | /v1/sync | [post sync](#operation-postsync) | Enqueue a full sync |
+| PUT | /v1/quotas/{project_id} | [put quotas project ID](#operation-putquotasprojectid) | Update Quota |
   
 
 
@@ -75,11 +75,11 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/datacenters/{datacenter_id} | [delete datacenters datacenter ID](#delete-datacenters-datacenter-id) | Delete a datacenter |
-| GET | /v1/datacenters | [get datacenters](#get-datacenters) | List datacenters |
-| GET | /v1/datacenters/{datacenter_id} | [get datacenters datacenter ID](#get-datacenters-datacenter-id) | Show datacenter detail |
-| POST | /v1/datacenters | [post datacenters](#post-datacenters) | Create new datacenter |
-| PUT | /v1/datacenters/{datacenter_id} | [put datacenters datacenter ID](#put-datacenters-datacenter-id) | Update a datacenter |
+| DELETE | /v1/datacenters/{datacenter_id} | [delete datacenters datacenter ID](#operation-deletedatacentersdatacenterid) | Delete a datacenter |
+| GET | /v1/datacenters | [get datacenters](#operation-getdatacenters) | List datacenters |
+| GET | /v1/datacenters/{datacenter_id} | [get datacenters datacenter ID](#operation-getdatacentersdatacenterid) | Show datacenter detail |
+| POST | /v1/datacenters | [post datacenters](#operation-postdatacenters) | Create new datacenter |
+| PUT | /v1/datacenters/{datacenter_id} | [put datacenters datacenter ID](#operation-putdatacentersdatacenterid) | Update a datacenter |
   
 
 
@@ -87,11 +87,11 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/domains/{domain_id} | [delete domains domain ID](#delete-domains-domain-id) | Delete a domain |
-| GET | /v1/domains | [get domains](#get-domains) | List domains |
-| GET | /v1/domains/{domain_id} | [get domains domain ID](#get-domains-domain-id) | Show domain detail |
-| POST | /v1/domains | [post domains](#post-domains) | Create new domain |
-| PUT | /v1/domains/{domain_id} | [put domains domain ID](#put-domains-domain-id) | Update a domain |
+| DELETE | /v1/domains/{domain_id} | [delete domains domain ID](#operation-deletedomainsdomainid) | Delete a domain |
+| GET | /v1/domains | [get domains](#operation-getdomains) | List domains |
+| GET | /v1/domains/{domain_id} | [get domains domain ID](#operation-getdomainsdomainid) | Show domain detail |
+| POST | /v1/domains | [post domains](#operation-postdomains) | Create new domain |
+| PUT | /v1/domains/{domain_id} | [put domains domain ID](#operation-putdomainsdomainid) | Update a domain |
   
 
 
@@ -99,11 +99,11 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/geomaps/{geomap_id} | [delete geomaps geomap ID](#delete-geomaps-geomap-id) | Delete a geographic map |
-| GET | /v1/geomaps | [get geomaps](#get-geomaps) | List geographic maps |
-| GET | /v1/geomaps/{geomap_id} | [get geomaps geomap ID](#get-geomaps-geomap-id) | Show geographic map detail |
-| POST | /v1/geomaps | [post geomaps](#post-geomaps) | Create new geographic map |
-| PUT | /v1/geomaps/{geomap_id} | [put geomaps geomap ID](#put-geomaps-geomap-id) | Update a geographic map |
+| DELETE | /v1/geomaps/{geomap_id} | [delete geomaps geomap ID](#operation-deletegeomapsgeomapid) | Delete a geographic map |
+| GET | /v1/geomaps | [get geomaps](#operation-getgeomaps) | List geographic maps |
+| GET | /v1/geomaps/{geomap_id} | [get geomaps geomap ID](#operation-getgeomapsgeomapid) | Show geographic map detail |
+| POST | /v1/geomaps | [post geomaps](#operation-postgeomaps) | Create new geographic map |
+| PUT | /v1/geomaps/{geomap_id} | [put geomaps geomap ID](#operation-putgeomapsgeomapid) | Update a geographic map |
   
 
 
@@ -111,11 +111,11 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/members/{member_id} | [delete members member ID](#delete-members-member-id) | Delete a member |
-| GET | /v1/members | [get members](#get-members) | List members |
-| GET | /v1/members/{member_id} | [get members member ID](#get-members-member-id) | Show member detail |
-| POST | /v1/members | [post members](#post-members) | Create new member |
-| PUT | /v1/members/{member_id} | [put members member ID](#put-members-member-id) | Update a member |
+| DELETE | /v1/members/{member_id} | [delete members member ID](#operation-deletemembersmemberid) | Delete a member |
+| GET | /v1/members | [get members](#operation-getmembers) | List members |
+| GET | /v1/members/{member_id} | [get members member ID](#operation-getmembersmemberid) | Show member detail |
+| POST | /v1/members | [post members](#operation-postmembers) | Create new member |
+| PUT | /v1/members/{member_id} | [put members member ID](#operation-putmembersmemberid) | Update a member |
   
 
 
@@ -123,11 +123,11 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/monitors/{monitor_id} | [delete monitors monitor ID](#delete-monitors-monitor-id) | Delete a monitor |
-| GET | /v1/monitors | [get monitors](#get-monitors) | List monitors |
-| GET | /v1/monitors/{monitor_id} | [get monitors monitor ID](#get-monitors-monitor-id) | Show monitor detail |
-| POST | /v1/monitors | [post monitors](#post-monitors) | Create new monitor |
-| PUT | /v1/monitors/{monitor_id} | [put monitors monitor ID](#put-monitors-monitor-id) | Update a monitor |
+| DELETE | /v1/monitors/{monitor_id} | [delete monitors monitor ID](#operation-deletemonitorsmonitorid) | Delete a monitor |
+| GET | /v1/monitors | [get monitors](#operation-getmonitors) | List monitors |
+| GET | /v1/monitors/{monitor_id} | [get monitors monitor ID](#operation-getmonitorsmonitorid) | Show monitor detail |
+| POST | /v1/monitors | [post monitors](#operation-postmonitors) | Create new monitor |
+| PUT | /v1/monitors/{monitor_id} | [put monitors monitor ID](#operation-putmonitorsmonitorid) | Update a monitor |
   
 
 
@@ -135,17 +135,19 @@ Administrative API
 
 | Method  | URI     | Name   | Summary |
 |---------|---------|--------|---------|
-| DELETE | /v1/pools/{pool_id} | [delete pools pool ID](#delete-pools-pool-id) | Delete a pool |
-| GET | /v1/pools | [get pools](#get-pools) | List pools |
-| GET | /v1/pools/{pool_id} | [get pools pool ID](#get-pools-pool-id) | Show pool detail |
-| POST | /v1/pools | [post pools](#post-pools) | Create new pool |
-| PUT | /v1/pools/{pool_id} | [put pools pool ID](#put-pools-pool-id) | Update a pool |
+| DELETE | /v1/pools/{pool_id} | [delete pools pool ID](#operation-deletepoolspoolid) | Delete a pool |
+| GET | /v1/pools | [get pools](#operation-getpools) | List pools |
+| GET | /v1/pools/{pool_id} | [get pools pool ID](#operation-getpoolspoolid) | Show pool detail |
+| POST | /v1/pools | [post pools](#operation-postpools) | Create new pool |
+| PUT | /v1/pools/{pool_id} | [put pools pool ID](#operation-putpoolspoolid) | Update a pool |
   
 
 
 ## Paths
 
-### <span id="delete-datacenters-datacenter-id"></span> Delete a datacenter (*DeleteDatacentersDatacenterID*)
+### Operation: DeleteDatacentersDatacenterID
+
+Delete a datacenter (*DeleteDatacentersDatacenterID*)
 
 ```
 DELETE /v1/datacenters/{datacenter_id}
@@ -160,47 +162,59 @@ DELETE /v1/datacenters/{datacenter_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-datacenters-datacenter-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-datacenters-datacenter-id-204-schema) |
-| [400](#delete-datacenters-datacenter-id-400) | Bad Request | Bad request |  | [schema](#delete-datacenters-datacenter-id-400-schema) |
-| [404](#delete-datacenters-datacenter-id-404) | Not Found | Not Found |  | [schema](#delete-datacenters-datacenter-id-404-schema) |
-| [default](#delete-datacenters-datacenter-id-default) | | Unexpected Error |  | [schema](#delete-datacenters-datacenter-id-default-schema) |
+| [204](#deletedatacentersdatacenterid-204) | No Content | Resource successfully deleted. |  | [schema](#deletedatacentersdatacenterid-204-schema) |
+| [400](#deletedatacentersdatacenterid-400) | Bad Request | Bad request |  | [schema](#deletedatacentersdatacenterid-400-schema) |
+| [404](#deletedatacentersdatacenterid-404) | Not Found | Not Found |  | [schema](#deletedatacentersdatacenterid-404-schema) |
+| [default](#deletedatacentersdatacenterid-default) | | Unexpected Error |  | [schema](#deletedatacentersdatacenterid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-datacenters-datacenter-id-204"></span> 204 - Resource successfully deleted.
+##### DeleteDatacentersDatacenterID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-datacenters-datacenter-id-204-schema"></span> Schema
+###### DeleteDatacentersDatacenterID 204 schema
 
-##### <span id="delete-datacenters-datacenter-id-400"></span> 400 - Bad request
+##### DeleteDatacentersDatacenterID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="delete-datacenters-datacenter-id-400-schema"></span> Schema
+###### DeleteDatacentersDatacenterID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-datacenters-datacenter-id-404"></span> 404 - Not Found
+##### DeleteDatacentersDatacenterID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-datacenters-datacenter-id-404-schema"></span> Schema
+###### DeleteDatacentersDatacenterID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-datacenters-datacenter-id-default"></span> Default Response
+##### DeleteDatacentersDatacenterID default
+
 Unexpected Error
 
-###### <span id="delete-datacenters-datacenter-id-default-schema"></span> Schema
+###### DeleteDatacentersDatacenterID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-domains-domain-id"></span> Delete a domain (*DeleteDomainsDomainID*)
+### Operation: DeleteDomainsDomainID
+
+Delete a domain (*DeleteDomainsDomainID*)
 
 ```
 DELETE /v1/domains/{domain_id}
@@ -215,47 +229,59 @@ DELETE /v1/domains/{domain_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-domains-domain-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-domains-domain-id-204-schema) |
-| [404](#delete-domains-domain-id-404) | Not Found | Not Found |  | [schema](#delete-domains-domain-id-404-schema) |
-| [409](#delete-domains-domain-id-409) | Conflict | Conflict |  | [schema](#delete-domains-domain-id-409-schema) |
-| [default](#delete-domains-domain-id-default) | | Unexpected Error |  | [schema](#delete-domains-domain-id-default-schema) |
+| [204](#deletedomainsdomainid-204) | No Content | Resource successfully deleted. |  | [schema](#deletedomainsdomainid-204-schema) |
+| [404](#deletedomainsdomainid-404) | Not Found | Not Found |  | [schema](#deletedomainsdomainid-404-schema) |
+| [409](#deletedomainsdomainid-409) | Conflict | Conflict |  | [schema](#deletedomainsdomainid-409-schema) |
+| [default](#deletedomainsdomainid-default) | | Unexpected Error |  | [schema](#deletedomainsdomainid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-domains-domain-id-204"></span> 204 - Resource successfully deleted.
+##### DeleteDomainsDomainID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-domains-domain-id-204-schema"></span> Schema
+###### DeleteDomainsDomainID 204 schema
 
-##### <span id="delete-domains-domain-id-404"></span> 404 - Not Found
+##### DeleteDomainsDomainID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-domains-domain-id-404-schema"></span> Schema
+###### DeleteDomainsDomainID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-domains-domain-id-409"></span> 409 - Conflict
+##### DeleteDomainsDomainID 409
+
+Conflict
+
 Status: Conflict
 
-###### <span id="delete-domains-domain-id-409-schema"></span> Schema
+###### DeleteDomainsDomainID 409 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-domains-domain-id-default"></span> Default Response
+##### DeleteDomainsDomainID default
+
 Unexpected Error
 
-###### <span id="delete-domains-domain-id-default-schema"></span> Schema
+###### DeleteDomainsDomainID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-geomaps-geomap-id"></span> Delete a geographic map (*DeleteGeomapsGeomapID*)
+### Operation: DeleteGeomapsGeomapID
+
+Delete a geographic map (*DeleteGeomapsGeomapID*)
 
 ```
 DELETE /v1/geomaps/{geomap_id}
@@ -270,37 +296,46 @@ DELETE /v1/geomaps/{geomap_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-geomaps-geomap-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-geomaps-geomap-id-204-schema) |
-| [404](#delete-geomaps-geomap-id-404) | Not Found | Not Found |  | [schema](#delete-geomaps-geomap-id-404-schema) |
-| [default](#delete-geomaps-geomap-id-default) | | Unexpected Error |  | [schema](#delete-geomaps-geomap-id-default-schema) |
+| [204](#deletegeomapsgeomapid-204) | No Content | Resource successfully deleted. |  | [schema](#deletegeomapsgeomapid-204-schema) |
+| [404](#deletegeomapsgeomapid-404) | Not Found | Not Found |  | [schema](#deletegeomapsgeomapid-404-schema) |
+| [default](#deletegeomapsgeomapid-default) | | Unexpected Error |  | [schema](#deletegeomapsgeomapid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-geomaps-geomap-id-204"></span> 204 - Resource successfully deleted.
+##### DeleteGeomapsGeomapID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-geomaps-geomap-id-204-schema"></span> Schema
+###### DeleteGeomapsGeomapID 204 schema
 
-##### <span id="delete-geomaps-geomap-id-404"></span> 404 - Not Found
+##### DeleteGeomapsGeomapID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-geomaps-geomap-id-404-schema"></span> Schema
+###### DeleteGeomapsGeomapID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-geomaps-geomap-id-default"></span> Default Response
+##### DeleteGeomapsGeomapID default
+
 Unexpected Error
 
-###### <span id="delete-geomaps-geomap-id-default-schema"></span> Schema
+###### DeleteGeomapsGeomapID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-members-member-id"></span> Delete a member (*DeleteMembersMemberID*)
+### Operation: DeleteMembersMemberID
+
+Delete a member (*DeleteMembersMemberID*)
 
 ```
 DELETE /v1/members/{member_id}
@@ -315,37 +350,46 @@ DELETE /v1/members/{member_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-members-member-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-members-member-id-204-schema) |
-| [404](#delete-members-member-id-404) | Not Found | Not Found |  | [schema](#delete-members-member-id-404-schema) |
-| [default](#delete-members-member-id-default) | | Unexpected Error |  | [schema](#delete-members-member-id-default-schema) |
+| [204](#deletemembersmemberid-204) | No Content | Resource successfully deleted. |  | [schema](#deletemembersmemberid-204-schema) |
+| [404](#deletemembersmemberid-404) | Not Found | Not Found |  | [schema](#deletemembersmemberid-404-schema) |
+| [default](#deletemembersmemberid-default) | | Unexpected Error |  | [schema](#deletemembersmemberid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-members-member-id-204"></span> 204 - Resource successfully deleted.
+##### DeleteMembersMemberID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-members-member-id-204-schema"></span> Schema
+###### DeleteMembersMemberID 204 schema
 
-##### <span id="delete-members-member-id-404"></span> 404 - Not Found
+##### DeleteMembersMemberID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-members-member-id-404-schema"></span> Schema
+###### DeleteMembersMemberID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-members-member-id-default"></span> Default Response
+##### DeleteMembersMemberID default
+
 Unexpected Error
 
-###### <span id="delete-members-member-id-default-schema"></span> Schema
+###### DeleteMembersMemberID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-monitors-monitor-id"></span> Delete a monitor (*DeleteMonitorsMonitorID*)
+### Operation: DeleteMonitorsMonitorID
+
+Delete a monitor (*DeleteMonitorsMonitorID*)
 
 ```
 DELETE /v1/monitors/{monitor_id}
@@ -360,37 +404,46 @@ DELETE /v1/monitors/{monitor_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-monitors-monitor-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-monitors-monitor-id-204-schema) |
-| [404](#delete-monitors-monitor-id-404) | Not Found | Not Found |  | [schema](#delete-monitors-monitor-id-404-schema) |
-| [default](#delete-monitors-monitor-id-default) | | Unexpected Error |  | [schema](#delete-monitors-monitor-id-default-schema) |
+| [204](#deletemonitorsmonitorid-204) | No Content | Resource successfully deleted. |  | [schema](#deletemonitorsmonitorid-204-schema) |
+| [404](#deletemonitorsmonitorid-404) | Not Found | Not Found |  | [schema](#deletemonitorsmonitorid-404-schema) |
+| [default](#deletemonitorsmonitorid-default) | | Unexpected Error |  | [schema](#deletemonitorsmonitorid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-monitors-monitor-id-204"></span> 204 - Resource successfully deleted.
+##### DeleteMonitorsMonitorID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-monitors-monitor-id-204-schema"></span> Schema
+###### DeleteMonitorsMonitorID 204 schema
 
-##### <span id="delete-monitors-monitor-id-404"></span> 404 - Not Found
+##### DeleteMonitorsMonitorID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-monitors-monitor-id-404-schema"></span> Schema
+###### DeleteMonitorsMonitorID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-monitors-monitor-id-default"></span> Default Response
+##### DeleteMonitorsMonitorID default
+
 Unexpected Error
 
-###### <span id="delete-monitors-monitor-id-default-schema"></span> Schema
+###### DeleteMonitorsMonitorID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-pools-pool-id"></span> Delete a pool (*DeletePoolsPoolID*)
+### Operation: DeletePoolsPoolID
+
+Delete a pool (*DeletePoolsPoolID*)
 
 ```
 DELETE /v1/pools/{pool_id}
@@ -405,47 +458,59 @@ DELETE /v1/pools/{pool_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-pools-pool-id-204) | No Content | Resource successfully deleted. |  | [schema](#delete-pools-pool-id-204-schema) |
-| [404](#delete-pools-pool-id-404) | Not Found | Not Found |  | [schema](#delete-pools-pool-id-404-schema) |
-| [409](#delete-pools-pool-id-409) | Conflict | Conflict |  | [schema](#delete-pools-pool-id-409-schema) |
-| [default](#delete-pools-pool-id-default) | | Unexpected Error |  | [schema](#delete-pools-pool-id-default-schema) |
+| [204](#deletepoolspoolid-204) | No Content | Resource successfully deleted. |  | [schema](#deletepoolspoolid-204-schema) |
+| [404](#deletepoolspoolid-404) | Not Found | Not Found |  | [schema](#deletepoolspoolid-404-schema) |
+| [409](#deletepoolspoolid-409) | Conflict | Conflict |  | [schema](#deletepoolspoolid-409-schema) |
+| [default](#deletepoolspoolid-default) | | Unexpected Error |  | [schema](#deletepoolspoolid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-pools-pool-id-204"></span> 204 - Resource successfully deleted.
+##### DeletePoolsPoolID 204
+
+Resource successfully deleted.
+
 Status: No Content
 
-###### <span id="delete-pools-pool-id-204-schema"></span> Schema
+###### DeletePoolsPoolID 204 schema
 
-##### <span id="delete-pools-pool-id-404"></span> 404 - Not Found
+##### DeletePoolsPoolID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-pools-pool-id-404-schema"></span> Schema
+###### DeletePoolsPoolID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-pools-pool-id-409"></span> 409 - Conflict
+##### DeletePoolsPoolID 409
+
+Conflict
+
 Status: Conflict
 
-###### <span id="delete-pools-pool-id-409-schema"></span> Schema
+###### DeletePoolsPoolID 409 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-pools-pool-id-default"></span> Default Response
+##### DeletePoolsPoolID default
+
 Unexpected Error
 
-###### <span id="delete-pools-pool-id-default-schema"></span> Schema
+###### DeletePoolsPoolID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="delete-quotas-project-id"></span> Reset all Quota of a project (*DeleteQuotasProjectID*)
+### Operation: DeleteQuotasProjectID
+
+Reset all Quota of a project (*DeleteQuotasProjectID*)
 
 ```
 DELETE /v1/quotas/{project_id}
@@ -460,37 +525,46 @@ DELETE /v1/quotas/{project_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [204](#delete-quotas-project-id-204) | No Content | Resource successfully reseted. |  | [schema](#delete-quotas-project-id-204-schema) |
-| [404](#delete-quotas-project-id-404) | Not Found | Not Found |  | [schema](#delete-quotas-project-id-404-schema) |
-| [default](#delete-quotas-project-id-default) | | Unexpected Error |  | [schema](#delete-quotas-project-id-default-schema) |
+| [204](#deletequotasprojectid-204) | No Content | Resource successfully reseted. |  | [schema](#deletequotasprojectid-204-schema) |
+| [404](#deletequotasprojectid-404) | Not Found | Not Found |  | [schema](#deletequotasprojectid-404-schema) |
+| [default](#deletequotasprojectid-default) | | Unexpected Error |  | [schema](#deletequotasprojectid-default-schema) |
 
 #### Responses
 
 
-##### <span id="delete-quotas-project-id-204"></span> 204 - Resource successfully reseted.
+##### DeleteQuotasProjectID 204
+
+Resource successfully reseted.
+
 Status: No Content
 
-###### <span id="delete-quotas-project-id-204-schema"></span> Schema
+###### DeleteQuotasProjectID 204 schema
 
-##### <span id="delete-quotas-project-id-404"></span> 404 - Not Found
+##### DeleteQuotasProjectID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="delete-quotas-project-id-404-schema"></span> Schema
+###### DeleteQuotasProjectID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="delete-quotas-project-id-default"></span> Default Response
+##### DeleteQuotasProjectID default
+
 Unexpected Error
 
-###### <span id="delete-quotas-project-id-default-schema"></span> Schema
+###### DeleteQuotasProjectID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="get-cidr-blocks"></span> List CIDR blocks of a service (*GetCidrBlocks*)
+### Operation: GetCIDRBlocks
+
+List CIDR blocks of a service (*GetCIDRBlocks*)
 
 ```
 GET /v1/cidr-blocks
@@ -505,31 +579,37 @@ GET /v1/cidr-blocks
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-cidr-blocks-200) | OK | A JSON array of CIDR blocks |  | [schema](#get-cidr-blocks-200-schema) |
-| [default](#get-cidr-blocks-default) | | Unexpected Error |  | [schema](#get-cidr-blocks-default-schema) |
+| [200](#getcidrblocks-200) | OK | A JSON array of CIDR blocks |  | [schema](#getcidrblocks-200-schema) |
+| [default](#getcidrblocks-default) | | Unexpected Error |  | [schema](#getcidrblocks-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-cidr-blocks-200"></span> 200 - A JSON array of CIDR blocks
+##### GetCIDRBlocks 200
+
+A JSON array of CIDR blocks
+
 Status: OK
 
-###### <span id="get-cidr-blocks-200-schema"></span> Schema
+###### GetCIDRBlocks 200 schema
    
   
 
 any
 
-##### <span id="get-cidr-blocks-default"></span> Default Response
+##### GetCIDRBlocks default
+
 Unexpected Error
 
-###### <span id="get-cidr-blocks-default-schema"></span> Schema
+###### GetCIDRBlocks default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-### <span id="get-datacenters"></span> List datacenters (*GetDatacenters*)
+### Operation: GetDatacenters
+
+List datacenters (*GetDatacenters*)
 
 ```
 GET /v1/datacenters
@@ -548,43 +628,50 @@ GET /v1/datacenters
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-datacenters-200) | OK | A JSON array of datacenters |  | [schema](#get-datacenters-200-schema) |
-| [400](#get-datacenters-400) | Bad Request | Bad request |  | [schema](#get-datacenters-400-schema) |
-| [default](#get-datacenters-default) | | Unexpected Error |  | [schema](#get-datacenters-default-schema) |
+| [200](#getdatacenters-200) | OK | A JSON array of datacenters |  | [schema](#getdatacenters-200-schema) |
+| [400](#getdatacenters-400) | Bad Request | Bad request |  | [schema](#getdatacenters-400-schema) |
+| [default](#getdatacenters-default) | | Unexpected Error |  | [schema](#getdatacenters-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-datacenters-200"></span> 200 - A JSON array of datacenters
+##### GetDatacenters 200
+
+A JSON array of datacenters
+
 Status: OK
 
-###### <span id="get-datacenters-200-schema"></span> Schema
+###### GetDatacenters 200 schema
    
   
 
-[GetDatacentersOKBody](#get-datacenters-o-k-body)
+[GetDatacentersOKBody](#model-getdatacentersokbody)
 
-##### <span id="get-datacenters-400"></span> 400 - Bad request
+##### GetDatacenters 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-datacenters-400-schema"></span> Schema
+###### GetDatacenters 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-datacenters-default"></span> Default Response
+##### GetDatacenters default
+
 Unexpected Error
 
-###### <span id="get-datacenters-default-schema"></span> Schema
+###### GetDatacenters default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-datacenters-o-k-body"></span> GetDatacentersOKBody**
+##### Model: GetDatacentersOKBody
 
 
   
@@ -595,12 +682,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| datacenters | [][Datacenter](#datacenter)| `[]*models.Datacenter` |  | |  |  |
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
+| datacenters | [][Datacenter](#model-datacenter)| `[]*models.Datacenter` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
 
 
 
-### <span id="get-datacenters-datacenter-id"></span> Show datacenter detail (*GetDatacentersDatacenterID*)
+### Operation: GetDatacentersDatacenterID
+
+Show datacenter detail (*GetDatacentersDatacenterID*)
 
 ```
 GET /v1/datacenters/{datacenter_id}
@@ -615,43 +704,50 @@ GET /v1/datacenters/{datacenter_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-datacenters-datacenter-id-200) | OK | Shows the details of a specific datacenter. |  | [schema](#get-datacenters-datacenter-id-200-schema) |
-| [404](#get-datacenters-datacenter-id-404) | Not Found | Not Found |  | [schema](#get-datacenters-datacenter-id-404-schema) |
-| [default](#get-datacenters-datacenter-id-default) | | Unexpected Error |  | [schema](#get-datacenters-datacenter-id-default-schema) |
+| [200](#getdatacentersdatacenterid-200) | OK | Shows the details of a specific datacenter. |  | [schema](#getdatacentersdatacenterid-200-schema) |
+| [404](#getdatacentersdatacenterid-404) | Not Found | Not Found |  | [schema](#getdatacentersdatacenterid-404-schema) |
+| [default](#getdatacentersdatacenterid-default) | | Unexpected Error |  | [schema](#getdatacentersdatacenterid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-datacenters-datacenter-id-200"></span> 200 - Shows the details of a specific datacenter.
+##### GetDatacentersDatacenterID 200
+
+Shows the details of a specific datacenter.
+
 Status: OK
 
-###### <span id="get-datacenters-datacenter-id-200-schema"></span> Schema
+###### GetDatacentersDatacenterID 200 schema
    
   
 
-[GetDatacentersDatacenterIDOKBody](#get-datacenters-datacenter-id-o-k-body)
+[GetDatacentersDatacenterIDOKBody](#model-getdatacentersdatacenteridokbody)
 
-##### <span id="get-datacenters-datacenter-id-404"></span> 404 - Not Found
+##### GetDatacentersDatacenterID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-datacenters-datacenter-id-404-schema"></span> Schema
+###### GetDatacentersDatacenterID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-datacenters-datacenter-id-default"></span> Default Response
+##### GetDatacentersDatacenterID default
+
 Unexpected Error
 
-###### <span id="get-datacenters-datacenter-id-default-schema"></span> Schema
+###### GetDatacentersDatacenterID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-datacenters-datacenter-id-o-k-body"></span> GetDatacentersDatacenterIDOKBody**
+##### Model: GetDatacentersDatacenterIDOKBody
 
 
   
@@ -662,11 +758,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| datacenter | [Datacenter](#datacenter)| `models.Datacenter` |  | |  |  |
+| datacenter | [Datacenter](#model-datacenter)| `models.Datacenter` |  | |  |  |
 
 
 
-### <span id="get-domains"></span> List domains (*GetDomains*)
+### Operation: GetDomains
+
+List domains (*GetDomains*)
 
 ```
 GET /v1/domains
@@ -685,43 +783,50 @@ GET /v1/domains
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-domains-200) | OK | A JSON array of domains |  | [schema](#get-domains-200-schema) |
-| [400](#get-domains-400) | Bad Request | Bad request |  | [schema](#get-domains-400-schema) |
-| [default](#get-domains-default) | | Unexpected Error |  | [schema](#get-domains-default-schema) |
+| [200](#getdomains-200) | OK | A JSON array of domains |  | [schema](#getdomains-200-schema) |
+| [400](#getdomains-400) | Bad Request | Bad request |  | [schema](#getdomains-400-schema) |
+| [default](#getdomains-default) | | Unexpected Error |  | [schema](#getdomains-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-domains-200"></span> 200 - A JSON array of domains
+##### GetDomains 200
+
+A JSON array of domains
+
 Status: OK
 
-###### <span id="get-domains-200-schema"></span> Schema
+###### GetDomains 200 schema
    
   
 
-[GetDomainsOKBody](#get-domains-o-k-body)
+[GetDomainsOKBody](#model-getdomainsokbody)
 
-##### <span id="get-domains-400"></span> 400 - Bad request
+##### GetDomains 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-domains-400-schema"></span> Schema
+###### GetDomains 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-domains-default"></span> Default Response
+##### GetDomains default
+
 Unexpected Error
 
-###### <span id="get-domains-default-schema"></span> Schema
+###### GetDomains default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-domains-o-k-body"></span> GetDomainsOKBody**
+##### Model: GetDomainsOKBody
 
 
   
@@ -732,12 +837,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| domains | [][Domain](#domain)| `[]*models.Domain` |  | |  |  |
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
+| domains | [][Domain](#model-domain)| `[]*models.Domain` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
 
 
 
-### <span id="get-domains-domain-id"></span> Show domain detail (*GetDomainsDomainID*)
+### Operation: GetDomainsDomainID
+
+Show domain detail (*GetDomainsDomainID*)
 
 ```
 GET /v1/domains/{domain_id}
@@ -752,43 +859,50 @@ GET /v1/domains/{domain_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-domains-domain-id-200) | OK | Shows the details of a specific domain. |  | [schema](#get-domains-domain-id-200-schema) |
-| [404](#get-domains-domain-id-404) | Not Found | Not Found |  | [schema](#get-domains-domain-id-404-schema) |
-| [default](#get-domains-domain-id-default) | | Unexpected Error |  | [schema](#get-domains-domain-id-default-schema) |
+| [200](#getdomainsdomainid-200) | OK | Shows the details of a specific domain. |  | [schema](#getdomainsdomainid-200-schema) |
+| [404](#getdomainsdomainid-404) | Not Found | Not Found |  | [schema](#getdomainsdomainid-404-schema) |
+| [default](#getdomainsdomainid-default) | | Unexpected Error |  | [schema](#getdomainsdomainid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-domains-domain-id-200"></span> 200 - Shows the details of a specific domain.
+##### GetDomainsDomainID 200
+
+Shows the details of a specific domain.
+
 Status: OK
 
-###### <span id="get-domains-domain-id-200-schema"></span> Schema
+###### GetDomainsDomainID 200 schema
    
   
 
-[GetDomainsDomainIDOKBody](#get-domains-domain-id-o-k-body)
+[GetDomainsDomainIDOKBody](#model-getdomainsdomainidokbody)
 
-##### <span id="get-domains-domain-id-404"></span> 404 - Not Found
+##### GetDomainsDomainID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-domains-domain-id-404-schema"></span> Schema
+###### GetDomainsDomainID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-domains-domain-id-default"></span> Default Response
+##### GetDomainsDomainID default
+
 Unexpected Error
 
-###### <span id="get-domains-domain-id-default-schema"></span> Schema
+###### GetDomainsDomainID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-domains-domain-id-o-k-body"></span> GetDomainsDomainIDOKBody**
+##### Model: GetDomainsDomainIDOKBody
 
 
   
@@ -799,11 +913,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| domain | [Domain](#domain)| `models.Domain` |  | |  |  |
+| domain | [Domain](#model-domain)| `models.Domain` |  | |  |  |
 
 
 
-### <span id="get-geomaps"></span> List geographic maps (*GetGeomaps*)
+### Operation: GetGeomaps
+
+List geographic maps (*GetGeomaps*)
 
 ```
 GET /v1/geomaps
@@ -823,43 +939,50 @@ GET /v1/geomaps
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-geomaps-200) | OK | A JSON array of geographic maps |  | [schema](#get-geomaps-200-schema) |
-| [400](#get-geomaps-400) | Bad Request | Bad request |  | [schema](#get-geomaps-400-schema) |
-| [default](#get-geomaps-default) | | Unexpected Error |  | [schema](#get-geomaps-default-schema) |
+| [200](#getgeomaps-200) | OK | A JSON array of geographic maps |  | [schema](#getgeomaps-200-schema) |
+| [400](#getgeomaps-400) | Bad Request | Bad request |  | [schema](#getgeomaps-400-schema) |
+| [default](#getgeomaps-default) | | Unexpected Error |  | [schema](#getgeomaps-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-geomaps-200"></span> 200 - A JSON array of geographic maps
+##### GetGeomaps 200
+
+A JSON array of geographic maps
+
 Status: OK
 
-###### <span id="get-geomaps-200-schema"></span> Schema
+###### GetGeomaps 200 schema
    
   
 
-[GetGeomapsOKBody](#get-geomaps-o-k-body)
+[GetGeomapsOKBody](#model-getgeomapsokbody)
 
-##### <span id="get-geomaps-400"></span> 400 - Bad request
+##### GetGeomaps 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-geomaps-400-schema"></span> Schema
+###### GetGeomaps 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-geomaps-default"></span> Default Response
+##### GetGeomaps default
+
 Unexpected Error
 
-###### <span id="get-geomaps-default-schema"></span> Schema
+###### GetGeomaps default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-geomaps-o-k-body"></span> GetGeomapsOKBody**
+##### Model: GetGeomapsOKBody
 
 
   
@@ -870,12 +993,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| geomaps | [][Geomap](#geomap)| `[]*models.Geomap` |  | |  |  |
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
+| geomaps | [][Geomap](#model-geomap)| `[]*models.Geomap` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
 
 
 
-### <span id="get-geomaps-geomap-id"></span> Show geographic map detail (*GetGeomapsGeomapID*)
+### Operation: GetGeomapsGeomapID
+
+Show geographic map detail (*GetGeomapsGeomapID*)
 
 ```
 GET /v1/geomaps/{geomap_id}
@@ -890,43 +1015,50 @@ GET /v1/geomaps/{geomap_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-geomaps-geomap-id-200) | OK | Shows the details of a specific geomap. |  | [schema](#get-geomaps-geomap-id-200-schema) |
-| [404](#get-geomaps-geomap-id-404) | Not Found | Not Found |  | [schema](#get-geomaps-geomap-id-404-schema) |
-| [default](#get-geomaps-geomap-id-default) | | Unexpected Error |  | [schema](#get-geomaps-geomap-id-default-schema) |
+| [200](#getgeomapsgeomapid-200) | OK | Shows the details of a specific geomap. |  | [schema](#getgeomapsgeomapid-200-schema) |
+| [404](#getgeomapsgeomapid-404) | Not Found | Not Found |  | [schema](#getgeomapsgeomapid-404-schema) |
+| [default](#getgeomapsgeomapid-default) | | Unexpected Error |  | [schema](#getgeomapsgeomapid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-geomaps-geomap-id-200"></span> 200 - Shows the details of a specific geomap.
+##### GetGeomapsGeomapID 200
+
+Shows the details of a specific geomap.
+
 Status: OK
 
-###### <span id="get-geomaps-geomap-id-200-schema"></span> Schema
+###### GetGeomapsGeomapID 200 schema
    
   
 
-[GetGeomapsGeomapIDOKBody](#get-geomaps-geomap-id-o-k-body)
+[GetGeomapsGeomapIDOKBody](#model-getgeomapsgeomapidokbody)
 
-##### <span id="get-geomaps-geomap-id-404"></span> 404 - Not Found
+##### GetGeomapsGeomapID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-geomaps-geomap-id-404-schema"></span> Schema
+###### GetGeomapsGeomapID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-geomaps-geomap-id-default"></span> Default Response
+##### GetGeomapsGeomapID default
+
 Unexpected Error
 
-###### <span id="get-geomaps-geomap-id-default-schema"></span> Schema
+###### GetGeomapsGeomapID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-geomaps-geomap-id-o-k-body"></span> GetGeomapsGeomapIDOKBody**
+##### Model: GetGeomapsGeomapIDOKBody
 
 
   
@@ -937,11 +1069,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| geomap | [Geomap](#geomap)| `models.Geomap` |  | |  |  |
+| geomap | [Geomap](#model-geomap)| `models.Geomap` |  | |  |  |
 
 
 
-### <span id="get-members"></span> List members (*GetMembers*)
+### Operation: GetMembers
+
+List members (*GetMembers*)
 
 ```
 GET /v1/members
@@ -960,43 +1094,50 @@ GET /v1/members
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-members-200) | OK | A JSON array of members |  | [schema](#get-members-200-schema) |
-| [400](#get-members-400) | Bad Request | Bad request |  | [schema](#get-members-400-schema) |
-| [default](#get-members-default) | | Unexpected Error |  | [schema](#get-members-default-schema) |
+| [200](#getmembers-200) | OK | A JSON array of members |  | [schema](#getmembers-200-schema) |
+| [400](#getmembers-400) | Bad Request | Bad request |  | [schema](#getmembers-400-schema) |
+| [default](#getmembers-default) | | Unexpected Error |  | [schema](#getmembers-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-members-200"></span> 200 - A JSON array of members
+##### GetMembers 200
+
+A JSON array of members
+
 Status: OK
 
-###### <span id="get-members-200-schema"></span> Schema
+###### GetMembers 200 schema
    
   
 
-[GetMembersOKBody](#get-members-o-k-body)
+[GetMembersOKBody](#model-getmembersokbody)
 
-##### <span id="get-members-400"></span> 400 - Bad request
+##### GetMembers 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-members-400-schema"></span> Schema
+###### GetMembers 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-members-default"></span> Default Response
+##### GetMembers default
+
 Unexpected Error
 
-###### <span id="get-members-default-schema"></span> Schema
+###### GetMembers default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-members-o-k-body"></span> GetMembersOKBody**
+##### Model: GetMembersOKBody
 
 
   
@@ -1007,12 +1148,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
-| members | [][Member](#member)| `[]*models.Member` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
+| members | [][Member](#model-member)| `[]*models.Member` |  | |  |  |
 
 
 
-### <span id="get-members-member-id"></span> Show member detail (*GetMembersMemberID*)
+### Operation: GetMembersMemberID
+
+Show member detail (*GetMembersMemberID*)
 
 ```
 GET /v1/members/{member_id}
@@ -1027,43 +1170,50 @@ GET /v1/members/{member_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-members-member-id-200) | OK | Shows the details of a specific member. |  | [schema](#get-members-member-id-200-schema) |
-| [404](#get-members-member-id-404) | Not Found | Not Found |  | [schema](#get-members-member-id-404-schema) |
-| [default](#get-members-member-id-default) | | Unexpected Error |  | [schema](#get-members-member-id-default-schema) |
+| [200](#getmembersmemberid-200) | OK | Shows the details of a specific member. |  | [schema](#getmembersmemberid-200-schema) |
+| [404](#getmembersmemberid-404) | Not Found | Not Found |  | [schema](#getmembersmemberid-404-schema) |
+| [default](#getmembersmemberid-default) | | Unexpected Error |  | [schema](#getmembersmemberid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-members-member-id-200"></span> 200 - Shows the details of a specific member.
+##### GetMembersMemberID 200
+
+Shows the details of a specific member.
+
 Status: OK
 
-###### <span id="get-members-member-id-200-schema"></span> Schema
+###### GetMembersMemberID 200 schema
    
   
 
-[GetMembersMemberIDOKBody](#get-members-member-id-o-k-body)
+[GetMembersMemberIDOKBody](#model-getmembersmemberidokbody)
 
-##### <span id="get-members-member-id-404"></span> 404 - Not Found
+##### GetMembersMemberID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-members-member-id-404-schema"></span> Schema
+###### GetMembersMemberID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-members-member-id-default"></span> Default Response
+##### GetMembersMemberID default
+
 Unexpected Error
 
-###### <span id="get-members-member-id-default-schema"></span> Schema
+###### GetMembersMemberID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-members-member-id-o-k-body"></span> GetMembersMemberIDOKBody**
+##### Model: GetMembersMemberIDOKBody
 
 
   
@@ -1074,11 +1224,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| member | [Member](#member)| `models.Member` |  | |  |  |
+| member | [Member](#model-member)| `models.Member` |  | |  |  |
 
 
 
-### <span id="get-monitors"></span> List monitors (*GetMonitors*)
+### Operation: GetMonitors
+
+List monitors (*GetMonitors*)
 
 ```
 GET /v1/monitors
@@ -1097,43 +1249,50 @@ GET /v1/monitors
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-monitors-200) | OK | A JSON array of monitors |  | [schema](#get-monitors-200-schema) |
-| [400](#get-monitors-400) | Bad Request | Bad request |  | [schema](#get-monitors-400-schema) |
-| [default](#get-monitors-default) | | Unexpected Error |  | [schema](#get-monitors-default-schema) |
+| [200](#getmonitors-200) | OK | A JSON array of monitors |  | [schema](#getmonitors-200-schema) |
+| [400](#getmonitors-400) | Bad Request | Bad request |  | [schema](#getmonitors-400-schema) |
+| [default](#getmonitors-default) | | Unexpected Error |  | [schema](#getmonitors-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-monitors-200"></span> 200 - A JSON array of monitors
+##### GetMonitors 200
+
+A JSON array of monitors
+
 Status: OK
 
-###### <span id="get-monitors-200-schema"></span> Schema
+###### GetMonitors 200 schema
    
   
 
-[GetMonitorsOKBody](#get-monitors-o-k-body)
+[GetMonitorsOKBody](#model-getmonitorsokbody)
 
-##### <span id="get-monitors-400"></span> 400 - Bad request
+##### GetMonitors 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-monitors-400-schema"></span> Schema
+###### GetMonitors 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-monitors-default"></span> Default Response
+##### GetMonitors default
+
 Unexpected Error
 
-###### <span id="get-monitors-default-schema"></span> Schema
+###### GetMonitors default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-monitors-o-k-body"></span> GetMonitorsOKBody**
+##### Model: GetMonitorsOKBody
 
 
   
@@ -1144,12 +1303,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
-| monitors | [][Monitor](#monitor)| `[]*models.Monitor` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
+| monitors | [][Monitor](#model-monitor)| `[]*models.Monitor` |  | |  |  |
 
 
 
-### <span id="get-monitors-monitor-id"></span> Show monitor detail (*GetMonitorsMonitorID*)
+### Operation: GetMonitorsMonitorID
+
+Show monitor detail (*GetMonitorsMonitorID*)
 
 ```
 GET /v1/monitors/{monitor_id}
@@ -1164,43 +1325,50 @@ GET /v1/monitors/{monitor_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-monitors-monitor-id-200) | OK | Shows the details of a specific monitor. |  | [schema](#get-monitors-monitor-id-200-schema) |
-| [404](#get-monitors-monitor-id-404) | Not Found | Not Found |  | [schema](#get-monitors-monitor-id-404-schema) |
-| [default](#get-monitors-monitor-id-default) | | Unexpected Error |  | [schema](#get-monitors-monitor-id-default-schema) |
+| [200](#getmonitorsmonitorid-200) | OK | Shows the details of a specific monitor. |  | [schema](#getmonitorsmonitorid-200-schema) |
+| [404](#getmonitorsmonitorid-404) | Not Found | Not Found |  | [schema](#getmonitorsmonitorid-404-schema) |
+| [default](#getmonitorsmonitorid-default) | | Unexpected Error |  | [schema](#getmonitorsmonitorid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-monitors-monitor-id-200"></span> 200 - Shows the details of a specific monitor.
+##### GetMonitorsMonitorID 200
+
+Shows the details of a specific monitor.
+
 Status: OK
 
-###### <span id="get-monitors-monitor-id-200-schema"></span> Schema
+###### GetMonitorsMonitorID 200 schema
    
   
 
-[GetMonitorsMonitorIDOKBody](#get-monitors-monitor-id-o-k-body)
+[GetMonitorsMonitorIDOKBody](#model-getmonitorsmonitoridokbody)
 
-##### <span id="get-monitors-monitor-id-404"></span> 404 - Not Found
+##### GetMonitorsMonitorID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-monitors-monitor-id-404-schema"></span> Schema
+###### GetMonitorsMonitorID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-monitors-monitor-id-default"></span> Default Response
+##### GetMonitorsMonitorID default
+
 Unexpected Error
 
-###### <span id="get-monitors-monitor-id-default-schema"></span> Schema
+###### GetMonitorsMonitorID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-monitors-monitor-id-o-k-body"></span> GetMonitorsMonitorIDOKBody**
+##### Model: GetMonitorsMonitorIDOKBody
 
 
   
@@ -1211,11 +1379,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| monitor | [Monitor](#monitor)| `models.Monitor` |  | |  |  |
+| monitor | [Monitor](#model-monitor)| `models.Monitor` |  | |  |  |
 
 
 
-### <span id="get-pools"></span> List pools (*GetPools*)
+### Operation: GetPools
+
+List pools (*GetPools*)
 
 ```
 GET /v1/pools
@@ -1235,43 +1405,50 @@ GET /v1/pools
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-pools-200) | OK | A JSON array of pools |  | [schema](#get-pools-200-schema) |
-| [400](#get-pools-400) | Bad Request | Bad request |  | [schema](#get-pools-400-schema) |
-| [default](#get-pools-default) | | Unexpected Error |  | [schema](#get-pools-default-schema) |
+| [200](#getpools-200) | OK | A JSON array of pools |  | [schema](#getpools-200-schema) |
+| [400](#getpools-400) | Bad Request | Bad request |  | [schema](#getpools-400-schema) |
+| [default](#getpools-default) | | Unexpected Error |  | [schema](#getpools-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-pools-200"></span> 200 - A JSON array of pools
+##### GetPools 200
+
+A JSON array of pools
+
 Status: OK
 
-###### <span id="get-pools-200-schema"></span> Schema
+###### GetPools 200 schema
    
   
 
-[GetPoolsOKBody](#get-pools-o-k-body)
+[GetPoolsOKBody](#model-getpoolsokbody)
 
-##### <span id="get-pools-400"></span> 400 - Bad request
+##### GetPools 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="get-pools-400-schema"></span> Schema
+###### GetPools 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-pools-default"></span> Default Response
+##### GetPools default
+
 Unexpected Error
 
-###### <span id="get-pools-default-schema"></span> Schema
+###### GetPools default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-pools-o-k-body"></span> GetPoolsOKBody**
+##### Model: GetPoolsOKBody
 
 
   
@@ -1282,12 +1459,14 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| links | [][Link](#link)| `[]*models.Link` |  | |  |  |
-| pools | [][Pool](#pool)| `[]*models.Pool` |  | |  |  |
+| links | [][Link](#model-link)| `[]*models.Link` |  | |  |  |
+| pools | [][Pool](#model-pool)| `[]*models.Pool` |  | |  |  |
 
 
 
-### <span id="get-pools-pool-id"></span> Show pool detail (*GetPoolsPoolID*)
+### Operation: GetPoolsPoolID
+
+Show pool detail (*GetPoolsPoolID*)
 
 ```
 GET /v1/pools/{pool_id}
@@ -1302,43 +1481,50 @@ GET /v1/pools/{pool_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-pools-pool-id-200) | OK | Shows the details of a specific pool. |  | [schema](#get-pools-pool-id-200-schema) |
-| [404](#get-pools-pool-id-404) | Not Found | Not Found |  | [schema](#get-pools-pool-id-404-schema) |
-| [default](#get-pools-pool-id-default) | | Unexpected Error |  | [schema](#get-pools-pool-id-default-schema) |
+| [200](#getpoolspoolid-200) | OK | Shows the details of a specific pool. |  | [schema](#getpoolspoolid-200-schema) |
+| [404](#getpoolspoolid-404) | Not Found | Not Found |  | [schema](#getpoolspoolid-404-schema) |
+| [default](#getpoolspoolid-default) | | Unexpected Error |  | [schema](#getpoolspoolid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-pools-pool-id-200"></span> 200 - Shows the details of a specific pool.
+##### GetPoolsPoolID 200
+
+Shows the details of a specific pool.
+
 Status: OK
 
-###### <span id="get-pools-pool-id-200-schema"></span> Schema
+###### GetPoolsPoolID 200 schema
    
   
 
-[GetPoolsPoolIDOKBody](#get-pools-pool-id-o-k-body)
+[GetPoolsPoolIDOKBody](#model-getpoolspoolidokbody)
 
-##### <span id="get-pools-pool-id-404"></span> 404 - Not Found
+##### GetPoolsPoolID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-pools-pool-id-404-schema"></span> Schema
+###### GetPoolsPoolID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-pools-pool-id-default"></span> Default Response
+##### GetPoolsPoolID default
+
 Unexpected Error
 
-###### <span id="get-pools-pool-id-default-schema"></span> Schema
+###### GetPoolsPoolID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-pools-pool-id-o-k-body"></span> GetPoolsPoolIDOKBody**
+##### Model: GetPoolsPoolIDOKBody
 
 
   
@@ -1349,11 +1535,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| pool | [Pool](#pool)| `models.Pool` |  | |  |  |
+| pool | [Pool](#model-pool)| `models.Pool` |  | |  |  |
 
 
 
-### <span id="get-quotas"></span> List Quotas (*GetQuotas*)
+### Operation: GetQuotas
+
+List Quotas (*GetQuotas*)
 
 ```
 GET /v1/quotas
@@ -1368,33 +1556,37 @@ GET /v1/quotas
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-quotas-200) | OK | A JSON array of quotas |  | [schema](#get-quotas-200-schema) |
-| [default](#get-quotas-default) | | Unexpected Error |  | [schema](#get-quotas-default-schema) |
+| [200](#getquotas-200) | OK | A JSON array of quotas |  | [schema](#getquotas-200-schema) |
+| [default](#getquotas-default) | | Unexpected Error |  | [schema](#getquotas-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-quotas-200"></span> 200 - A JSON array of quotas
+##### GetQuotas 200
+
+A JSON array of quotas
+
 Status: OK
 
-###### <span id="get-quotas-200-schema"></span> Schema
+###### GetQuotas 200 schema
    
   
 
-[GetQuotasOKBody](#get-quotas-o-k-body)
+[GetQuotasOKBody](#model-getquotasokbody)
 
-##### <span id="get-quotas-default"></span> Default Response
+##### GetQuotas default
+
 Unexpected Error
 
-###### <span id="get-quotas-default-schema"></span> Schema
+###### GetQuotas default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-quotas-o-k-body"></span> GetQuotasOKBody**
+##### Model: GetQuotasOKBody
 
 
   
@@ -1405,17 +1597,17 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quotas | [][GetQuotasOKBodyQuotasItems0](#get-quotas-o-k-body-quotas-items0)| `[]*GetQuotasOKBodyQuotasItems0` |  | |  |  |
+| quotas | [][GetQuotasOKBodyQuotasItems0](#model-getquotasokbodyquotasitems0)| `[]*GetQuotasOKBodyQuotasItems0` |  | |  |  |
 
 
 
-**<span id="get-quotas-o-k-body-quotas-items0"></span> GetQuotasOKBodyQuotasItems0**
+##### Model: GetQuotasOKBodyQuotasItems0
 
 
   
 
 
-* composed type [Quota](#quota)
+* composed type [Quota](#model-quota)
 * inlined member (*AO1*)
 
 
@@ -1428,7 +1620,9 @@ Unexpected Error
 
 
 
-### <span id="get-quotas-defaults"></span> Show Quota Defaults (*GetQuotasDefaults*)
+### Operation: GetQuotasDefaults
+
+Show Quota Defaults (*GetQuotasDefaults*)
 
 ```
 GET /v1/quotas/defaults
@@ -1437,33 +1631,37 @@ GET /v1/quotas/defaults
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-quotas-defaults-200) | OK | Show the quota defaults configured for new projects. |  | [schema](#get-quotas-defaults-200-schema) |
-| [default](#get-quotas-defaults-default) | | Unexpected Error |  | [schema](#get-quotas-defaults-default-schema) |
+| [200](#getquotasdefaults-200) | OK | Show the quota defaults configured for new projects. |  | [schema](#getquotasdefaults-200-schema) |
+| [default](#getquotasdefaults-default) | | Unexpected Error |  | [schema](#getquotasdefaults-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-quotas-defaults-200"></span> 200 - Show the quota defaults configured for new projects.
+##### GetQuotasDefaults 200
+
+Show the quota defaults configured for new projects.
+
 Status: OK
 
-###### <span id="get-quotas-defaults-200-schema"></span> Schema
+###### GetQuotasDefaults 200 schema
    
   
 
-[GetQuotasDefaultsOKBody](#get-quotas-defaults-o-k-body)
+[GetQuotasDefaultsOKBody](#model-getquotasdefaultsokbody)
 
-##### <span id="get-quotas-defaults-default"></span> Default Response
+##### GetQuotasDefaults default
+
 Unexpected Error
 
-###### <span id="get-quotas-defaults-default-schema"></span> Schema
+###### GetQuotasDefaults default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-quotas-defaults-o-k-body"></span> GetQuotasDefaultsOKBody**
+##### Model: GetQuotasDefaultsOKBody
 
 
   
@@ -1474,11 +1672,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quota | [Quota](#quota)| `models.Quota` |  | |  |  |
+| quota | [Quota](#model-quota)| `models.Quota` |  | |  |  |
 
 
 
-### <span id="get-quotas-project-id"></span> Show Quota detail (*GetQuotasProjectID*)
+### Operation: GetQuotasProjectID
+
+Show Quota detail (*GetQuotasProjectID*)
 
 ```
 GET /v1/quotas/{project_id}
@@ -1493,43 +1693,50 @@ GET /v1/quotas/{project_id}
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-quotas-project-id-200) | OK | Shows the details of a specific monitor. |  | [schema](#get-quotas-project-id-200-schema) |
-| [404](#get-quotas-project-id-404) | Not Found | Not Found |  | [schema](#get-quotas-project-id-404-schema) |
-| [default](#get-quotas-project-id-default) | | Unexpected Error |  | [schema](#get-quotas-project-id-default-schema) |
+| [200](#getquotasprojectid-200) | OK | Shows the details of a specific monitor. |  | [schema](#getquotasprojectid-200-schema) |
+| [404](#getquotasprojectid-404) | Not Found | Not Found |  | [schema](#getquotasprojectid-404-schema) |
+| [default](#getquotasprojectid-default) | | Unexpected Error |  | [schema](#getquotasprojectid-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-quotas-project-id-200"></span> 200 - Shows the details of a specific monitor.
+##### GetQuotasProjectID 200
+
+Shows the details of a specific monitor.
+
 Status: OK
 
-###### <span id="get-quotas-project-id-200-schema"></span> Schema
+###### GetQuotasProjectID 200 schema
    
   
 
-[GetQuotasProjectIDOKBody](#get-quotas-project-id-o-k-body)
+[GetQuotasProjectIDOKBody](#model-getquotasprojectidokbody)
 
-##### <span id="get-quotas-project-id-404"></span> 404 - Not Found
+##### GetQuotasProjectID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="get-quotas-project-id-404-schema"></span> Schema
+###### GetQuotasProjectID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="get-quotas-project-id-default"></span> Default Response
+##### GetQuotasProjectID default
+
 Unexpected Error
 
-###### <span id="get-quotas-project-id-default-schema"></span> Schema
+###### GetQuotasProjectID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-quotas-project-id-o-k-body"></span> GetQuotasProjectIDOKBody**
+##### Model: GetQuotasProjectIDOKBody
 
 
   
@@ -1540,11 +1747,22 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quota | [](#)| `` |  | |  |  |
+| quota | [GetQuotasProjectIDOKBodyQuota](#model-getquotasprojectidokbodyquota)| `GetQuotasProjectIDOKBodyQuota` |  | |  |  |
 
 
 
-### <span id="get-services"></span> List Services (*GetServices*)
+##### Model: GetQuotasProjectIDOKBodyQuota
+
+
+  
+
+
+* composed type [Quota](#model-quota)
+* composed type [QuotaUsage](#model-quotausage)
+
+### Operation: GetServices
+
+List Services (*GetServices*)
 
 ```
 GET /v1/services
@@ -1553,33 +1771,37 @@ GET /v1/services
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [200](#get-services-200) | OK | A JSON array of services |  | [schema](#get-services-200-schema) |
-| [default](#get-services-default) | | Unexpected Error |  | [schema](#get-services-default-schema) |
+| [200](#getservices-200) | OK | A JSON array of services |  | [schema](#getservices-200-schema) |
+| [default](#getservices-default) | | Unexpected Error |  | [schema](#getservices-default-schema) |
 
 #### Responses
 
 
-##### <span id="get-services-200"></span> 200 - A JSON array of services
+##### GetServices 200
+
+A JSON array of services
+
 Status: OK
 
-###### <span id="get-services-200-schema"></span> Schema
+###### GetServices 200 schema
    
   
 
-[GetServicesOKBody](#get-services-o-k-body)
+[GetServicesOKBody](#model-getservicesokbody)
 
-##### <span id="get-services-default"></span> Default Response
+##### GetServices default
+
 Unexpected Error
 
-###### <span id="get-services-default-schema"></span> Schema
+###### GetServices default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="get-services-o-k-body"></span> GetServicesOKBody**
+##### Model: GetServicesOKBody
 
 
   
@@ -1590,11 +1812,13 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| services | [][Service](#service)| `[]*models.Service` |  | |  |  |
+| services | [][Service](#model-service)| `[]*models.Service` |  | |  |  |
 
 
 
-### <span id="post-datacenters"></span> Create new datacenter (*PostDatacenters*)
+### Operation: PostDatacenters
+
+Create new datacenter (*PostDatacenters*)
 
 ```
 POST /v1/datacenters
@@ -1604,73 +1828,68 @@ POST /v1/datacenters
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| datacenter | `body` | [PostDatacentersBody](#post-datacenters-body) | `PostDatacentersBody` | | ✓ | |  |
+| datacenter | `body` | [PostDatacentersBody](#model-postdatacentersbody) | `PostDatacentersBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-datacenters-201) | Created | Created datacenter. |  | [schema](#post-datacenters-201-schema) |
-| [400](#post-datacenters-400) | Bad Request | Bad request |  | [schema](#post-datacenters-400-schema) |
-| [404](#post-datacenters-404) | Not Found | Not Found |  | [schema](#post-datacenters-404-schema) |
-| [default](#post-datacenters-default) | | Unexpected Error |  | [schema](#post-datacenters-default-schema) |
+| [201](#postdatacenters-201) | Created | Created datacenter. |  | [schema](#postdatacenters-201-schema) |
+| [400](#postdatacenters-400) | Bad Request | Bad request |  | [schema](#postdatacenters-400-schema) |
+| [404](#postdatacenters-404) | Not Found | Not Found |  | [schema](#postdatacenters-404-schema) |
+| [default](#postdatacenters-default) | | Unexpected Error |  | [schema](#postdatacenters-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-datacenters-201"></span> 201 - Created datacenter.
+##### PostDatacenters 201
+
+Created datacenter.
+
 Status: Created
 
-###### <span id="post-datacenters-201-schema"></span> Schema
+###### PostDatacenters 201 schema
    
   
 
-[PostDatacentersCreatedBody](#post-datacenters-created-body)
+[PostDatacentersCreatedBody](#model-postdatacenterscreatedbody)
 
-##### <span id="post-datacenters-400"></span> 400 - Bad request
+##### PostDatacenters 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-datacenters-400-schema"></span> Schema
+###### PostDatacenters 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-datacenters-404"></span> 404 - Not Found
+##### PostDatacenters 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="post-datacenters-404-schema"></span> Schema
+###### PostDatacenters 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-datacenters-default"></span> Default Response
+##### PostDatacenters default
+
 Unexpected Error
 
-###### <span id="post-datacenters-default-schema"></span> Schema
+###### PostDatacenters default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-datacenters-body"></span> PostDatacentersBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| datacenter | [Datacenter](#datacenter)| `models.Datacenter` | ✓ | |  |  |
-
-
-
-**<span id="post-datacenters-created-body"></span> PostDatacentersCreatedBody**
+##### Model: PostDatacentersBody
 
 
   
@@ -1681,11 +1900,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| datacenter | [Datacenter](#datacenter)| `models.Datacenter` |  | |  |  |
+| datacenter | [Datacenter](#model-datacenter)| `models.Datacenter` | ✓ | |  |  |
 
 
 
-### <span id="post-domains"></span> Create new domain (*PostDomains*)
+##### Model: PostDatacentersCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| datacenter | [Datacenter](#model-datacenter)| `models.Datacenter` |  | |  |  |
+
+
+
+### Operation: PostDomains
+
+Create new domain (*PostDomains*)
 
 ```
 POST /v1/domains
@@ -1695,63 +1931,55 @@ POST /v1/domains
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| domain | `body` | [PostDomainsBody](#post-domains-body) | `PostDomainsBody` | | ✓ | |  |
+| domain | `body` | [PostDomainsBody](#model-postdomainsbody) | `PostDomainsBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-domains-201) | Created | Created domain. |  | [schema](#post-domains-201-schema) |
-| [400](#post-domains-400) | Bad Request | Bad request |  | [schema](#post-domains-400-schema) |
-| [default](#post-domains-default) | | Unexpected Error |  | [schema](#post-domains-default-schema) |
+| [201](#postdomains-201) | Created | Created domain. |  | [schema](#postdomains-201-schema) |
+| [400](#postdomains-400) | Bad Request | Bad request |  | [schema](#postdomains-400-schema) |
+| [default](#postdomains-default) | | Unexpected Error |  | [schema](#postdomains-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-domains-201"></span> 201 - Created domain.
+##### PostDomains 201
+
+Created domain.
+
 Status: Created
 
-###### <span id="post-domains-201-schema"></span> Schema
+###### PostDomains 201 schema
    
   
 
-[PostDomainsCreatedBody](#post-domains-created-body)
+[PostDomainsCreatedBody](#model-postdomainscreatedbody)
 
-##### <span id="post-domains-400"></span> 400 - Bad request
+##### PostDomains 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-domains-400-schema"></span> Schema
+###### PostDomains 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-domains-default"></span> Default Response
+##### PostDomains default
+
 Unexpected Error
 
-###### <span id="post-domains-default-schema"></span> Schema
+###### PostDomains default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-domains-body"></span> PostDomainsBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| domain | [Domain](#domain)| `models.Domain` | ✓ | |  |  |
-
-
-
-**<span id="post-domains-created-body"></span> PostDomainsCreatedBody**
+##### Model: PostDomainsBody
 
 
   
@@ -1762,11 +1990,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| domain | [Domain](#domain)| `models.Domain` |  | |  |  |
+| domain | [Domain](#model-domain)| `models.Domain` | ✓ | |  |  |
 
 
 
-### <span id="post-geomaps"></span> Create new geographic map (*PostGeomaps*)
+##### Model: PostDomainsCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| domain | [Domain](#model-domain)| `models.Domain` |  | |  |  |
+
+
+
+### Operation: PostGeomaps
+
+Create new geographic map (*PostGeomaps*)
 
 ```
 POST /v1/geomaps
@@ -1776,73 +2021,68 @@ POST /v1/geomaps
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| geomap | `body` | [PostGeomapsBody](#post-geomaps-body) | `PostGeomapsBody` | | ✓ | |  |
+| geomap | `body` | [PostGeomapsBody](#model-postgeomapsbody) | `PostGeomapsBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-geomaps-201) | Created | Created geomap. |  | [schema](#post-geomaps-201-schema) |
-| [400](#post-geomaps-400) | Bad Request | Bad request |  | [schema](#post-geomaps-400-schema) |
-| [404](#post-geomaps-404) | Not Found | Not Found |  | [schema](#post-geomaps-404-schema) |
-| [default](#post-geomaps-default) | | Unexpected Error |  | [schema](#post-geomaps-default-schema) |
+| [201](#postgeomaps-201) | Created | Created geomap. |  | [schema](#postgeomaps-201-schema) |
+| [400](#postgeomaps-400) | Bad Request | Bad request |  | [schema](#postgeomaps-400-schema) |
+| [404](#postgeomaps-404) | Not Found | Not Found |  | [schema](#postgeomaps-404-schema) |
+| [default](#postgeomaps-default) | | Unexpected Error |  | [schema](#postgeomaps-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-geomaps-201"></span> 201 - Created geomap.
+##### PostGeomaps 201
+
+Created geomap.
+
 Status: Created
 
-###### <span id="post-geomaps-201-schema"></span> Schema
+###### PostGeomaps 201 schema
    
   
 
-[PostGeomapsCreatedBody](#post-geomaps-created-body)
+[PostGeomapsCreatedBody](#model-postgeomapscreatedbody)
 
-##### <span id="post-geomaps-400"></span> 400 - Bad request
+##### PostGeomaps 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-geomaps-400-schema"></span> Schema
+###### PostGeomaps 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-geomaps-404"></span> 404 - Not Found
+##### PostGeomaps 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="post-geomaps-404-schema"></span> Schema
+###### PostGeomaps 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-geomaps-default"></span> Default Response
+##### PostGeomaps default
+
 Unexpected Error
 
-###### <span id="post-geomaps-default-schema"></span> Schema
+###### PostGeomaps default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-geomaps-body"></span> PostGeomapsBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| geomap | [Geomap](#geomap)| `models.Geomap` | ✓ | |  |  |
-
-
-
-**<span id="post-geomaps-created-body"></span> PostGeomapsCreatedBody**
+##### Model: PostGeomapsBody
 
 
   
@@ -1853,11 +2093,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| geomap | [Geomap](#geomap)| `models.Geomap` |  | |  |  |
+| geomap | [Geomap](#model-geomap)| `models.Geomap` | ✓ | |  |  |
 
 
 
-### <span id="post-members"></span> Create new member (*PostMembers*)
+##### Model: PostGeomapsCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| geomap | [Geomap](#model-geomap)| `models.Geomap` |  | |  |  |
+
+
+
+### Operation: PostMembers
+
+Create new member (*PostMembers*)
 
 ```
 POST /v1/members
@@ -1867,73 +2124,68 @@ POST /v1/members
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| member | `body` | [PostMembersBody](#post-members-body) | `PostMembersBody` | | ✓ | |  |
+| member | `body` | [PostMembersBody](#model-postmembersbody) | `PostMembersBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-members-201) | Created | Created member. |  | [schema](#post-members-201-schema) |
-| [400](#post-members-400) | Bad Request | Bad request |  | [schema](#post-members-400-schema) |
-| [404](#post-members-404) | Not Found | Not Found |  | [schema](#post-members-404-schema) |
-| [default](#post-members-default) | | Unexpected Error |  | [schema](#post-members-default-schema) |
+| [201](#postmembers-201) | Created | Created member. |  | [schema](#postmembers-201-schema) |
+| [400](#postmembers-400) | Bad Request | Bad request |  | [schema](#postmembers-400-schema) |
+| [404](#postmembers-404) | Not Found | Not Found |  | [schema](#postmembers-404-schema) |
+| [default](#postmembers-default) | | Unexpected Error |  | [schema](#postmembers-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-members-201"></span> 201 - Created member.
+##### PostMembers 201
+
+Created member.
+
 Status: Created
 
-###### <span id="post-members-201-schema"></span> Schema
+###### PostMembers 201 schema
    
   
 
-[PostMembersCreatedBody](#post-members-created-body)
+[PostMembersCreatedBody](#model-postmemberscreatedbody)
 
-##### <span id="post-members-400"></span> 400 - Bad request
+##### PostMembers 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-members-400-schema"></span> Schema
+###### PostMembers 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-members-404"></span> 404 - Not Found
+##### PostMembers 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="post-members-404-schema"></span> Schema
+###### PostMembers 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-members-default"></span> Default Response
+##### PostMembers default
+
 Unexpected Error
 
-###### <span id="post-members-default-schema"></span> Schema
+###### PostMembers default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-members-body"></span> PostMembersBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| member | [Member](#member)| `models.Member` | ✓ | |  |  |
-
-
-
-**<span id="post-members-created-body"></span> PostMembersCreatedBody**
+##### Model: PostMembersBody
 
 
   
@@ -1944,11 +2196,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| member | [Member](#member)| `models.Member` |  | |  |  |
+| member | [Member](#model-member)| `models.Member` | ✓ | |  |  |
 
 
 
-### <span id="post-monitors"></span> Create new monitor (*PostMonitors*)
+##### Model: PostMembersCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| member | [Member](#model-member)| `models.Member` |  | |  |  |
+
+
+
+### Operation: PostMonitors
+
+Create new monitor (*PostMonitors*)
 
 ```
 POST /v1/monitors
@@ -1990,73 +2259,68 @@ Caveats:
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| monitor | `body` | [PostMonitorsBody](#post-monitors-body) | `PostMonitorsBody` | | ✓ | |  |
+| monitor | `body` | [PostMonitorsBody](#model-postmonitorsbody) | `PostMonitorsBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-monitors-201) | Created | Created monitor. |  | [schema](#post-monitors-201-schema) |
-| [400](#post-monitors-400) | Bad Request | Bad request |  | [schema](#post-monitors-400-schema) |
-| [404](#post-monitors-404) | Not Found | Not Found |  | [schema](#post-monitors-404-schema) |
-| [default](#post-monitors-default) | | Unexpected Error |  | [schema](#post-monitors-default-schema) |
+| [201](#postmonitors-201) | Created | Created monitor. |  | [schema](#postmonitors-201-schema) |
+| [400](#postmonitors-400) | Bad Request | Bad request |  | [schema](#postmonitors-400-schema) |
+| [404](#postmonitors-404) | Not Found | Not Found |  | [schema](#postmonitors-404-schema) |
+| [default](#postmonitors-default) | | Unexpected Error |  | [schema](#postmonitors-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-monitors-201"></span> 201 - Created monitor.
+##### PostMonitors 201
+
+Created monitor.
+
 Status: Created
 
-###### <span id="post-monitors-201-schema"></span> Schema
+###### PostMonitors 201 schema
    
   
 
-[PostMonitorsCreatedBody](#post-monitors-created-body)
+[PostMonitorsCreatedBody](#model-postmonitorscreatedbody)
 
-##### <span id="post-monitors-400"></span> 400 - Bad request
+##### PostMonitors 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-monitors-400-schema"></span> Schema
+###### PostMonitors 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-monitors-404"></span> 404 - Not Found
+##### PostMonitors 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="post-monitors-404-schema"></span> Schema
+###### PostMonitors 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-monitors-default"></span> Default Response
+##### PostMonitors default
+
 Unexpected Error
 
-###### <span id="post-monitors-default-schema"></span> Schema
+###### PostMonitors default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-monitors-body"></span> PostMonitorsBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| monitor | [Monitor](#monitor)| `models.Monitor` | ✓ | |  |  |
-
-
-
-**<span id="post-monitors-created-body"></span> PostMonitorsCreatedBody**
+##### Model: PostMonitorsBody
 
 
   
@@ -2067,11 +2331,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| monitor | [Monitor](#monitor)| `models.Monitor` |  | |  |  |
+| monitor | [Monitor](#model-monitor)| `models.Monitor` | ✓ | |  |  |
 
 
 
-### <span id="post-pools"></span> Create new pool (*PostPools*)
+##### Model: PostMonitorsCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| monitor | [Monitor](#model-monitor)| `models.Monitor` |  | |  |  |
+
+
+
+### Operation: PostPools
+
+Create new pool (*PostPools*)
 
 ```
 POST /v1/pools
@@ -2081,63 +2362,55 @@ POST /v1/pools
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| pool | `body` | [PostPoolsBody](#post-pools-body) | `PostPoolsBody` | | ✓ | |  |
+| pool | `body` | [PostPoolsBody](#model-postpoolsbody) | `PostPoolsBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [201](#post-pools-201) | Created | Created pool. |  | [schema](#post-pools-201-schema) |
-| [400](#post-pools-400) | Bad Request | Bad request |  | [schema](#post-pools-400-schema) |
-| [default](#post-pools-default) | | Unexpected Error |  | [schema](#post-pools-default-schema) |
+| [201](#postpools-201) | Created | Created pool. |  | [schema](#postpools-201-schema) |
+| [400](#postpools-400) | Bad Request | Bad request |  | [schema](#postpools-400-schema) |
+| [default](#postpools-default) | | Unexpected Error |  | [schema](#postpools-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-pools-201"></span> 201 - Created pool.
+##### PostPools 201
+
+Created pool.
+
 Status: Created
 
-###### <span id="post-pools-201-schema"></span> Schema
+###### PostPools 201 schema
    
   
 
-[PostPoolsCreatedBody](#post-pools-created-body)
+[PostPoolsCreatedBody](#model-postpoolscreatedbody)
 
-##### <span id="post-pools-400"></span> 400 - Bad request
+##### PostPools 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="post-pools-400-schema"></span> Schema
+###### PostPools 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="post-pools-default"></span> Default Response
+##### PostPools default
+
 Unexpected Error
 
-###### <span id="post-pools-default-schema"></span> Schema
+###### PostPools default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-pools-body"></span> PostPoolsBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| pool | [Pool](#pool)| `models.Pool` | ✓ | |  |  |
-
-
-
-**<span id="post-pools-created-body"></span> PostPoolsCreatedBody**
+##### Model: PostPoolsBody
 
 
   
@@ -2148,11 +2421,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| pool | [Pool](#pool)| `models.Pool` |  | |  |  |
+| pool | [Pool](#model-pool)| `models.Pool` | ✓ | |  |  |
 
 
 
-### <span id="post-sync"></span> Enqueue a full sync (*PostSync*)
+##### Model: PostPoolsCreatedBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| pool | [Pool](#model-pool)| `models.Pool` |  | |  |  |
+
+
+
+### Operation: PostSync
+
+Enqueue a full sync (*PostSync*)
 
 ```
 POST /v1/sync
@@ -2162,34 +2452,38 @@ POST /v1/sync
 
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
-| domains | `body` | [PostSyncBody](#post-sync-body) | `PostSyncBody` | | ✓ | |  |
+| domains | `body` | [PostSyncBody](#model-postsyncbody) | `PostSyncBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#post-sync-202) | Accepted | Full sync has been enqueued. |  | [schema](#post-sync-202-schema) |
-| [default](#post-sync-default) | | Unexpected Error |  | [schema](#post-sync-default-schema) |
+| [202](#postsync-202) | Accepted | Full sync has been enqueued. |  | [schema](#postsync-202-schema) |
+| [default](#postsync-default) | | Unexpected Error |  | [schema](#postsync-default-schema) |
 
 #### Responses
 
 
-##### <span id="post-sync-202"></span> 202 - Full sync has been enqueued.
+##### PostSync 202
+
+Full sync has been enqueued.
+
 Status: Accepted
 
-###### <span id="post-sync-202-schema"></span> Schema
+###### PostSync 202 schema
 
-##### <span id="post-sync-default"></span> Default Response
+##### PostSync default
+
 Unexpected Error
 
-###### <span id="post-sync-default-schema"></span> Schema
+###### PostSync default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="post-sync-body"></span> PostSyncBody**
+##### Model: PostSyncBody
 
 
   
@@ -2204,7 +2498,9 @@ Unexpected Error
 
 
 
-### <span id="put-datacenters-datacenter-id"></span> Update a datacenter (*PutDatacentersDatacenterID*)
+### Operation: PutDatacentersDatacenterID
+
+Update a datacenter (*PutDatacentersDatacenterID*)
 
 ```
 PUT /v1/datacenters/{datacenter_id}
@@ -2215,73 +2511,68 @@ PUT /v1/datacenters/{datacenter_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | datacenter_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the datacenter |
-| datacenter | `body` | [PutDatacentersDatacenterIDBody](#put-datacenters-datacenter-id-body) | `PutDatacentersDatacenterIDBody` | | ✓ | |  |
+| datacenter | `body` | [PutDatacentersDatacenterIDBody](#model-putdatacentersdatacenteridbody) | `PutDatacentersDatacenterIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-datacenters-datacenter-id-202) | Accepted | Updated datacenter. |  | [schema](#put-datacenters-datacenter-id-202-schema) |
-| [400](#put-datacenters-datacenter-id-400) | Bad Request | Bad request |  | [schema](#put-datacenters-datacenter-id-400-schema) |
-| [404](#put-datacenters-datacenter-id-404) | Not Found | Not Found |  | [schema](#put-datacenters-datacenter-id-404-schema) |
-| [default](#put-datacenters-datacenter-id-default) | | Unexpected Error |  | [schema](#put-datacenters-datacenter-id-default-schema) |
+| [202](#putdatacentersdatacenterid-202) | Accepted | Updated datacenter. |  | [schema](#putdatacentersdatacenterid-202-schema) |
+| [400](#putdatacentersdatacenterid-400) | Bad Request | Bad request |  | [schema](#putdatacentersdatacenterid-400-schema) |
+| [404](#putdatacentersdatacenterid-404) | Not Found | Not Found |  | [schema](#putdatacentersdatacenterid-404-schema) |
+| [default](#putdatacentersdatacenterid-default) | | Unexpected Error |  | [schema](#putdatacentersdatacenterid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-datacenters-datacenter-id-202"></span> 202 - Updated datacenter.
+##### PutDatacentersDatacenterID 202
+
+Updated datacenter.
+
 Status: Accepted
 
-###### <span id="put-datacenters-datacenter-id-202-schema"></span> Schema
+###### PutDatacentersDatacenterID 202 schema
    
   
 
-[PutDatacentersDatacenterIDAcceptedBody](#put-datacenters-datacenter-id-accepted-body)
+[PutDatacentersDatacenterIDAcceptedBody](#model-putdatacentersdatacenteridacceptedbody)
 
-##### <span id="put-datacenters-datacenter-id-400"></span> 400 - Bad request
+##### PutDatacentersDatacenterID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="put-datacenters-datacenter-id-400-schema"></span> Schema
+###### PutDatacentersDatacenterID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-datacenters-datacenter-id-404"></span> 404 - Not Found
+##### PutDatacentersDatacenterID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-datacenters-datacenter-id-404-schema"></span> Schema
+###### PutDatacentersDatacenterID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-datacenters-datacenter-id-default"></span> Default Response
+##### PutDatacentersDatacenterID default
+
 Unexpected Error
 
-###### <span id="put-datacenters-datacenter-id-default-schema"></span> Schema
+###### PutDatacentersDatacenterID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-datacenters-datacenter-id-accepted-body"></span> PutDatacentersDatacenterIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| datacenter | [Datacenter](#datacenter)| `models.Datacenter` |  | |  |  |
-
-
-
-**<span id="put-datacenters-datacenter-id-body"></span> PutDatacentersDatacenterIDBody**
+##### Model: PutDatacentersDatacenterIDAcceptedBody
 
 
   
@@ -2292,11 +2583,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| datacenter | [Datacenter](#datacenter)| `models.Datacenter` | ✓ | |  |  |
+| datacenter | [Datacenter](#model-datacenter)| `models.Datacenter` |  | |  |  |
 
 
 
-### <span id="put-domains-domain-id"></span> Update a domain (*PutDomainsDomainID*)
+##### Model: PutDatacentersDatacenterIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| datacenter | [Datacenter](#model-datacenter)| `models.Datacenter` | ✓ | |  |  |
+
+
+
+### Operation: PutDomainsDomainID
+
+Update a domain (*PutDomainsDomainID*)
 
 ```
 PUT /v1/domains/{domain_id}
@@ -2307,83 +2615,81 @@ PUT /v1/domains/{domain_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | domain_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the domain |
-| domain | `body` | [PutDomainsDomainIDBody](#put-domains-domain-id-body) | `PutDomainsDomainIDBody` | | ✓ | |  |
+| domain | `body` | [PutDomainsDomainIDBody](#model-putdomainsdomainidbody) | `PutDomainsDomainIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-domains-domain-id-202) | Accepted | Updated domain. |  | [schema](#put-domains-domain-id-202-schema) |
-| [400](#put-domains-domain-id-400) | Bad Request | Bad request |  | [schema](#put-domains-domain-id-400-schema) |
-| [404](#put-domains-domain-id-404) | Not Found | Not Found |  | [schema](#put-domains-domain-id-404-schema) |
-| [409](#put-domains-domain-id-409) | Conflict | Conflict |  | [schema](#put-domains-domain-id-409-schema) |
-| [default](#put-domains-domain-id-default) | | Unexpected Error |  | [schema](#put-domains-domain-id-default-schema) |
+| [202](#putdomainsdomainid-202) | Accepted | Updated domain. |  | [schema](#putdomainsdomainid-202-schema) |
+| [400](#putdomainsdomainid-400) | Bad Request | Bad request |  | [schema](#putdomainsdomainid-400-schema) |
+| [404](#putdomainsdomainid-404) | Not Found | Not Found |  | [schema](#putdomainsdomainid-404-schema) |
+| [409](#putdomainsdomainid-409) | Conflict | Conflict |  | [schema](#putdomainsdomainid-409-schema) |
+| [default](#putdomainsdomainid-default) | | Unexpected Error |  | [schema](#putdomainsdomainid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-domains-domain-id-202"></span> 202 - Updated domain.
+##### PutDomainsDomainID 202
+
+Updated domain.
+
 Status: Accepted
 
-###### <span id="put-domains-domain-id-202-schema"></span> Schema
+###### PutDomainsDomainID 202 schema
    
   
 
-[PutDomainsDomainIDAcceptedBody](#put-domains-domain-id-accepted-body)
+[PutDomainsDomainIDAcceptedBody](#model-putdomainsdomainidacceptedbody)
 
-##### <span id="put-domains-domain-id-400"></span> 400 - Bad request
+##### PutDomainsDomainID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="put-domains-domain-id-400-schema"></span> Schema
+###### PutDomainsDomainID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-domains-domain-id-404"></span> 404 - Not Found
+##### PutDomainsDomainID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-domains-domain-id-404-schema"></span> Schema
+###### PutDomainsDomainID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-domains-domain-id-409"></span> 409 - Conflict
+##### PutDomainsDomainID 409
+
+Conflict
+
 Status: Conflict
 
-###### <span id="put-domains-domain-id-409-schema"></span> Schema
+###### PutDomainsDomainID 409 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-domains-domain-id-default"></span> Default Response
+##### PutDomainsDomainID default
+
 Unexpected Error
 
-###### <span id="put-domains-domain-id-default-schema"></span> Schema
+###### PutDomainsDomainID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-domains-domain-id-accepted-body"></span> PutDomainsDomainIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| domain | [Domain](#domain)| `models.Domain` |  | |  |  |
-
-
-
-**<span id="put-domains-domain-id-body"></span> PutDomainsDomainIDBody**
+##### Model: PutDomainsDomainIDAcceptedBody
 
 
   
@@ -2394,11 +2700,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| domain | [Domain](#domain)| `models.Domain` | ✓ | |  |  |
+| domain | [Domain](#model-domain)| `models.Domain` |  | |  |  |
 
 
 
-### <span id="put-geomaps-geomap-id"></span> Update a geographic map (*PutGeomapsGeomapID*)
+##### Model: PutDomainsDomainIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| domain | [Domain](#model-domain)| `models.Domain` | ✓ | |  |  |
+
+
+
+### Operation: PutGeomapsGeomapID
+
+Update a geographic map (*PutGeomapsGeomapID*)
 
 ```
 PUT /v1/geomaps/{geomap_id}
@@ -2409,73 +2732,68 @@ PUT /v1/geomaps/{geomap_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | geomap_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the geomap |
-| geomap | `body` | [PutGeomapsGeomapIDBody](#put-geomaps-geomap-id-body) | `PutGeomapsGeomapIDBody` | | ✓ | |  |
+| geomap | `body` | [PutGeomapsGeomapIDBody](#model-putgeomapsgeomapidbody) | `PutGeomapsGeomapIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-geomaps-geomap-id-202) | Accepted | Updated geomap. |  | [schema](#put-geomaps-geomap-id-202-schema) |
-| [400](#put-geomaps-geomap-id-400) | Bad Request | Bad request |  | [schema](#put-geomaps-geomap-id-400-schema) |
-| [404](#put-geomaps-geomap-id-404) | Not Found | Not Found |  | [schema](#put-geomaps-geomap-id-404-schema) |
-| [default](#put-geomaps-geomap-id-default) | | Unexpected Error |  | [schema](#put-geomaps-geomap-id-default-schema) |
+| [202](#putgeomapsgeomapid-202) | Accepted | Updated geomap. |  | [schema](#putgeomapsgeomapid-202-schema) |
+| [400](#putgeomapsgeomapid-400) | Bad Request | Bad request |  | [schema](#putgeomapsgeomapid-400-schema) |
+| [404](#putgeomapsgeomapid-404) | Not Found | Not Found |  | [schema](#putgeomapsgeomapid-404-schema) |
+| [default](#putgeomapsgeomapid-default) | | Unexpected Error |  | [schema](#putgeomapsgeomapid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-geomaps-geomap-id-202"></span> 202 - Updated geomap.
+##### PutGeomapsGeomapID 202
+
+Updated geomap.
+
 Status: Accepted
 
-###### <span id="put-geomaps-geomap-id-202-schema"></span> Schema
+###### PutGeomapsGeomapID 202 schema
    
   
 
-[PutGeomapsGeomapIDAcceptedBody](#put-geomaps-geomap-id-accepted-body)
+[PutGeomapsGeomapIDAcceptedBody](#model-putgeomapsgeomapidacceptedbody)
 
-##### <span id="put-geomaps-geomap-id-400"></span> 400 - Bad request
+##### PutGeomapsGeomapID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="put-geomaps-geomap-id-400-schema"></span> Schema
+###### PutGeomapsGeomapID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-geomaps-geomap-id-404"></span> 404 - Not Found
+##### PutGeomapsGeomapID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-geomaps-geomap-id-404-schema"></span> Schema
+###### PutGeomapsGeomapID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-geomaps-geomap-id-default"></span> Default Response
+##### PutGeomapsGeomapID default
+
 Unexpected Error
 
-###### <span id="put-geomaps-geomap-id-default-schema"></span> Schema
+###### PutGeomapsGeomapID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-geomaps-geomap-id-accepted-body"></span> PutGeomapsGeomapIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| geomap | [Geomap](#geomap)| `models.Geomap` |  | |  |  |
-
-
-
-**<span id="put-geomaps-geomap-id-body"></span> PutGeomapsGeomapIDBody**
+##### Model: PutGeomapsGeomapIDAcceptedBody
 
 
   
@@ -2486,11 +2804,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| geomap | [Geomap](#geomap)| `models.Geomap` | ✓ | |  |  |
+| geomap | [Geomap](#model-geomap)| `models.Geomap` |  | |  |  |
 
 
 
-### <span id="put-members-member-id"></span> Update a member (*PutMembersMemberID*)
+##### Model: PutGeomapsGeomapIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| geomap | [Geomap](#model-geomap)| `models.Geomap` | ✓ | |  |  |
+
+
+
+### Operation: PutMembersMemberID
+
+Update a member (*PutMembersMemberID*)
 
 ```
 PUT /v1/members/{member_id}
@@ -2501,73 +2836,68 @@ PUT /v1/members/{member_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | member_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the member |
-| member | `body` | [PutMembersMemberIDBody](#put-members-member-id-body) | `PutMembersMemberIDBody` | | ✓ | |  |
+| member | `body` | [PutMembersMemberIDBody](#model-putmembersmemberidbody) | `PutMembersMemberIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-members-member-id-202) | Accepted | Updated member. |  | [schema](#put-members-member-id-202-schema) |
-| [400](#put-members-member-id-400) | Bad Request | Bad request |  | [schema](#put-members-member-id-400-schema) |
-| [404](#put-members-member-id-404) | Not Found | Not Found |  | [schema](#put-members-member-id-404-schema) |
-| [default](#put-members-member-id-default) | | Unexpected Error |  | [schema](#put-members-member-id-default-schema) |
+| [202](#putmembersmemberid-202) | Accepted | Updated member. |  | [schema](#putmembersmemberid-202-schema) |
+| [400](#putmembersmemberid-400) | Bad Request | Bad request |  | [schema](#putmembersmemberid-400-schema) |
+| [404](#putmembersmemberid-404) | Not Found | Not Found |  | [schema](#putmembersmemberid-404-schema) |
+| [default](#putmembersmemberid-default) | | Unexpected Error |  | [schema](#putmembersmemberid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-members-member-id-202"></span> 202 - Updated member.
+##### PutMembersMemberID 202
+
+Updated member.
+
 Status: Accepted
 
-###### <span id="put-members-member-id-202-schema"></span> Schema
+###### PutMembersMemberID 202 schema
    
   
 
-[PutMembersMemberIDAcceptedBody](#put-members-member-id-accepted-body)
+[PutMembersMemberIDAcceptedBody](#model-putmembersmemberidacceptedbody)
 
-##### <span id="put-members-member-id-400"></span> 400 - Bad request
+##### PutMembersMemberID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="put-members-member-id-400-schema"></span> Schema
+###### PutMembersMemberID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-members-member-id-404"></span> 404 - Not Found
+##### PutMembersMemberID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-members-member-id-404-schema"></span> Schema
+###### PutMembersMemberID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-members-member-id-default"></span> Default Response
+##### PutMembersMemberID default
+
 Unexpected Error
 
-###### <span id="put-members-member-id-default-schema"></span> Schema
+###### PutMembersMemberID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-members-member-id-accepted-body"></span> PutMembersMemberIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| member | [Member](#member)| `models.Member` |  | |  |  |
-
-
-
-**<span id="put-members-member-id-body"></span> PutMembersMemberIDBody**
+##### Model: PutMembersMemberIDAcceptedBody
 
 
   
@@ -2578,11 +2908,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| member | [Member](#member)| `models.Member` | ✓ | |  |  |
+| member | [Member](#model-member)| `models.Member` |  | |  |  |
 
 
 
-### <span id="put-monitors-monitor-id"></span> Update a monitor (*PutMonitorsMonitorID*)
+##### Model: PutMembersMemberIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| member | [Member](#model-member)| `models.Member` | ✓ | |  |  |
+
+
+
+### Operation: PutMonitorsMonitorID
+
+Update a monitor (*PutMonitorsMonitorID*)
 
 ```
 PUT /v1/monitors/{monitor_id}
@@ -2593,73 +2940,68 @@ PUT /v1/monitors/{monitor_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | monitor_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the monitor |
-| monitor | `body` | [PutMonitorsMonitorIDBody](#put-monitors-monitor-id-body) | `PutMonitorsMonitorIDBody` | | ✓ | |  |
+| monitor | `body` | [PutMonitorsMonitorIDBody](#model-putmonitorsmonitoridbody) | `PutMonitorsMonitorIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-monitors-monitor-id-202) | Accepted | Updated monitor. |  | [schema](#put-monitors-monitor-id-202-schema) |
-| [400](#put-monitors-monitor-id-400) | Bad Request | Bad request |  | [schema](#put-monitors-monitor-id-400-schema) |
-| [404](#put-monitors-monitor-id-404) | Not Found | Not Found |  | [schema](#put-monitors-monitor-id-404-schema) |
-| [default](#put-monitors-monitor-id-default) | | Unexpected Error |  | [schema](#put-monitors-monitor-id-default-schema) |
+| [202](#putmonitorsmonitorid-202) | Accepted | Updated monitor. |  | [schema](#putmonitorsmonitorid-202-schema) |
+| [400](#putmonitorsmonitorid-400) | Bad Request | Bad request |  | [schema](#putmonitorsmonitorid-400-schema) |
+| [404](#putmonitorsmonitorid-404) | Not Found | Not Found |  | [schema](#putmonitorsmonitorid-404-schema) |
+| [default](#putmonitorsmonitorid-default) | | Unexpected Error |  | [schema](#putmonitorsmonitorid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-monitors-monitor-id-202"></span> 202 - Updated monitor.
+##### PutMonitorsMonitorID 202
+
+Updated monitor.
+
 Status: Accepted
 
-###### <span id="put-monitors-monitor-id-202-schema"></span> Schema
+###### PutMonitorsMonitorID 202 schema
    
   
 
-[PutMonitorsMonitorIDAcceptedBody](#put-monitors-monitor-id-accepted-body)
+[PutMonitorsMonitorIDAcceptedBody](#model-putmonitorsmonitoridacceptedbody)
 
-##### <span id="put-monitors-monitor-id-400"></span> 400 - Bad request
+##### PutMonitorsMonitorID 400
+
+Bad request
+
 Status: Bad Request
 
-###### <span id="put-monitors-monitor-id-400-schema"></span> Schema
+###### PutMonitorsMonitorID 400 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-monitors-monitor-id-404"></span> 404 - Not Found
+##### PutMonitorsMonitorID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-monitors-monitor-id-404-schema"></span> Schema
+###### PutMonitorsMonitorID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-monitors-monitor-id-default"></span> Default Response
+##### PutMonitorsMonitorID default
+
 Unexpected Error
 
-###### <span id="put-monitors-monitor-id-default-schema"></span> Schema
+###### PutMonitorsMonitorID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-monitors-monitor-id-accepted-body"></span> PutMonitorsMonitorIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| monitor | [Monitor](#monitor)| `models.Monitor` |  | |  |  |
-
-
-
-**<span id="put-monitors-monitor-id-body"></span> PutMonitorsMonitorIDBody**
+##### Model: PutMonitorsMonitorIDAcceptedBody
 
 
   
@@ -2670,11 +3012,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| monitor | [Monitor](#monitor)| `models.Monitor` | ✓ | |  |  |
+| monitor | [Monitor](#model-monitor)| `models.Monitor` |  | |  |  |
 
 
 
-### <span id="put-pools-pool-id"></span> Update a pool (*PutPoolsPoolID*)
+##### Model: PutMonitorsMonitorIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| monitor | [Monitor](#model-monitor)| `models.Monitor` | ✓ | |  |  |
+
+
+
+### Operation: PutPoolsPoolID
+
+Update a pool (*PutPoolsPoolID*)
 
 ```
 PUT /v1/pools/{pool_id}
@@ -2685,73 +3044,68 @@ PUT /v1/pools/{pool_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | pool_id | `path` | uuid (formatted string) | `strfmt.UUID` |  | ✓ |  | The UUID of the pool |
-| pool | `body` | [PutPoolsPoolIDBody](#put-pools-pool-id-body) | `PutPoolsPoolIDBody` | | ✓ | |  |
+| pool | `body` | [PutPoolsPoolIDBody](#model-putpoolspoolidbody) | `PutPoolsPoolIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-pools-pool-id-202) | Accepted | Updated pool. |  | [schema](#put-pools-pool-id-202-schema) |
-| [404](#put-pools-pool-id-404) | Not Found | Not Found |  | [schema](#put-pools-pool-id-404-schema) |
-| [409](#put-pools-pool-id-409) | Conflict | Conflict |  | [schema](#put-pools-pool-id-409-schema) |
-| [default](#put-pools-pool-id-default) | | Unexpected Error |  | [schema](#put-pools-pool-id-default-schema) |
+| [202](#putpoolspoolid-202) | Accepted | Updated pool. |  | [schema](#putpoolspoolid-202-schema) |
+| [404](#putpoolspoolid-404) | Not Found | Not Found |  | [schema](#putpoolspoolid-404-schema) |
+| [409](#putpoolspoolid-409) | Conflict | Conflict |  | [schema](#putpoolspoolid-409-schema) |
+| [default](#putpoolspoolid-default) | | Unexpected Error |  | [schema](#putpoolspoolid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-pools-pool-id-202"></span> 202 - Updated pool.
+##### PutPoolsPoolID 202
+
+Updated pool.
+
 Status: Accepted
 
-###### <span id="put-pools-pool-id-202-schema"></span> Schema
+###### PutPoolsPoolID 202 schema
    
   
 
-[PutPoolsPoolIDAcceptedBody](#put-pools-pool-id-accepted-body)
+[PutPoolsPoolIDAcceptedBody](#model-putpoolspoolidacceptedbody)
 
-##### <span id="put-pools-pool-id-404"></span> 404 - Not Found
+##### PutPoolsPoolID 404
+
+Not Found
+
 Status: Not Found
 
-###### <span id="put-pools-pool-id-404-schema"></span> Schema
+###### PutPoolsPoolID 404 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-pools-pool-id-409"></span> 409 - Conflict
+##### PutPoolsPoolID 409
+
+Conflict
+
 Status: Conflict
 
-###### <span id="put-pools-pool-id-409-schema"></span> Schema
+###### PutPoolsPoolID 409 schema
    
   
 
-[Error](#error)
+[Error](#model-error)
 
-##### <span id="put-pools-pool-id-default"></span> Default Response
+##### PutPoolsPoolID default
+
 Unexpected Error
 
-###### <span id="put-pools-pool-id-default-schema"></span> Schema
+###### PutPoolsPoolID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-pools-pool-id-accepted-body"></span> PutPoolsPoolIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| pool | [Pool](#pool)| `models.Pool` |  | |  |  |
-
-
-
-**<span id="put-pools-pool-id-body"></span> PutPoolsPoolIDBody**
+##### Model: PutPoolsPoolIDAcceptedBody
 
 
   
@@ -2762,11 +3116,28 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| pool | [Pool](#pool)| `models.Pool` | ✓ | |  |  |
+| pool | [Pool](#model-pool)| `models.Pool` |  | |  |  |
 
 
 
-### <span id="put-quotas-project-id"></span> Update Quota (*PutQuotasProjectID*)
+##### Model: PutPoolsPoolIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| pool | [Pool](#model-pool)| `models.Pool` | ✓ | |  |  |
+
+
+
+### Operation: PutQuotasProjectID
+
+Update Quota (*PutQuotasProjectID*)
 
 ```
 PUT /v1/quotas/{project_id}
@@ -2777,53 +3148,42 @@ PUT /v1/quotas/{project_id}
 | Name | Source | Type | Go type | Separator | Required | Default | Description |
 |------|--------|------|---------|-----------| :------: |---------|-------------|
 | project_id | `path` | string | `string` |  | ✓ |  | The ID of the project to query. |
-| quota | `body` | [PutQuotasProjectIDBody](#put-quotas-project-id-body) | `PutQuotasProjectIDBody` | | ✓ | |  |
+| quota | `body` | [PutQuotasProjectIDBody](#model-putquotasprojectidbody) | `PutQuotasProjectIDBody` | | ✓ | |  |
 
 #### All responses
 | Code | Status | Description | Has headers | Schema |
 |------|--------|-------------|:-----------:|--------|
-| [202](#put-quotas-project-id-202) | Accepted | Updated quota for a project. |  | [schema](#put-quotas-project-id-202-schema) |
-| [default](#put-quotas-project-id-default) | | Unexpected Error |  | [schema](#put-quotas-project-id-default-schema) |
+| [202](#putquotasprojectid-202) | Accepted | Updated quota for a project. |  | [schema](#putquotasprojectid-202-schema) |
+| [default](#putquotasprojectid-default) | | Unexpected Error |  | [schema](#putquotasprojectid-default-schema) |
 
 #### Responses
 
 
-##### <span id="put-quotas-project-id-202"></span> 202 - Updated quota for a project.
+##### PutQuotasProjectID 202
+
+Updated quota for a project.
+
 Status: Accepted
 
-###### <span id="put-quotas-project-id-202-schema"></span> Schema
+###### PutQuotasProjectID 202 schema
    
   
 
-[PutQuotasProjectIDAcceptedBody](#put-quotas-project-id-accepted-body)
+[PutQuotasProjectIDAcceptedBody](#model-putquotasprojectidacceptedbody)
 
-##### <span id="put-quotas-project-id-default"></span> Default Response
+##### PutQuotasProjectID default
+
 Unexpected Error
 
-###### <span id="put-quotas-project-id-default-schema"></span> Schema
+###### PutQuotasProjectID default schema
 
   
 
-[Error](#error)
+[Error](#model-error)
 
-###### Inlined models
+#### Inlined models
 
-**<span id="put-quotas-project-id-accepted-body"></span> PutQuotasProjectIDAcceptedBody**
-
-
-  
-
-
-
-**Properties**
-
-| Name | Type | Go type | Required | Default | Description | Example |
-|------|------|---------|:--------:| ------- |-------------|---------|
-| quota | [Quota](#quota)| `models.Quota` |  | |  |  |
-
-
-
-**<span id="put-quotas-project-id-body"></span> PutQuotasProjectIDBody**
+##### Model: PutQuotasProjectIDAcceptedBody
 
 
   
@@ -2834,13 +3194,30 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| quota | [Quota](#quota)| `models.Quota` | ✓ | |  |  |
+| quota | [Quota](#model-quota)| `models.Quota` |  | |  |  |
+
+
+
+##### Model: PutQuotasProjectIDBody
+
+
+  
+
+
+
+**Properties**
+
+| Name | Type | Go type | Required | Default | Description | Example |
+|------|------|---------|:--------:| ------- |-------------|---------|
+| quota | [Quota](#model-quota)| `models.Quota` | ✓ | |  |  |
 
 
 
 ## Models
 
-### <span id="datacenter"></span> datacenter
+### Model: Datacenter
+
+Spec name: `datacenter`
 
 
   
@@ -2870,7 +3247,9 @@ Unexpected Error
 
 
 
-### <span id="domain"></span> domain
+### Model: Domain
+
+Spec name: `domain`
 
 
 > A representation of a domain
@@ -2903,7 +3282,9 @@ Unexpected Error
 
 
 
-### <span id="error"></span> error
+### Model: Error
+
+Spec name: `error`
 
 
   
@@ -2919,7 +3300,9 @@ Unexpected Error
 
 
 
-### <span id="geomap"></span> geomap
+### Model: Geomap
+
+Spec name: `geomap`
 
 
   
@@ -2930,7 +3313,7 @@ Unexpected Error
 
 | Name | Type | Go type | Required | Default | Description | Example |
 |------|------|---------|:--------:| ------- |-------------|---------|
-| assignments | [][GeomapAssignmentsItems0](#geomap-assignments-items0)| `[]*GeomapAssignmentsItems0` |  | | Country to datacenter assignments. |  |
+| assignments | [][GeomapAssignmentsItems0](#model-geomapassignmentsitems0)| `[]*GeomapAssignmentsItems0` |  | | Country to datacenter assignments. |  |
 | created_at | date-time (formatted string)| `strfmt.DateTime` |  | | The UTC date and timestamp when the resource was created. | `2020-05-11T17:21:34` |
 | default_datacenter | uuid (formatted string)| `strfmt.UUID` | ✓ | | Datacenter ID |  |
 | id | uuid (formatted string)| `strfmt.UUID` |  | | The id of the resource. |  |
@@ -2945,7 +3328,7 @@ Unexpected Error
 
 #### Inlined models
 
-**<span id="geomap-assignments-items0"></span> GeomapAssignmentsItems0**
+##### Model: GeomapAssignmentsItems0
 
 
 > Assignment.
@@ -2964,7 +3347,9 @@ Unexpected Error
 
 
 
-### <span id="link"></span> link
+### Model: Link
+
+Spec name: `link`
 
 
   
@@ -2980,7 +3365,9 @@ Unexpected Error
 
 
 
-### <span id="member"></span> member
+### Model: Member
+
+Spec name: `member`
 
 
   
@@ -3006,7 +3393,9 @@ Unexpected Error
 
 
 
-### <span id="monitor"></span> monitor
+### Model: Monitor
+
+Spec name: `monitor`
 
 
   
@@ -3035,7 +3424,9 @@ Unexpected Error
 
 
 
-### <span id="pool"></span> pool
+### Model: Pool
+
+Spec name: `pool`
 
 
   
@@ -3060,7 +3451,9 @@ Unexpected Error
 
 
 
-### <span id="quota"></span> quota
+### Model: Quota
+
+Spec name: `quota`
 
 
   
@@ -3080,7 +3473,9 @@ Unexpected Error
 
 
 
-### <span id="quota-usage"></span> quota_usage
+### Model: QuotaUsage
+
+Spec name: `quota_usage`
 
 
   
@@ -3100,7 +3495,9 @@ Unexpected Error
 
 
 
-### <span id="service"></span> service
+### Model: Service
+
+Spec name: `service`
 
 
   
@@ -3114,7 +3511,7 @@ Unexpected Error
 | heartbeat | date-time (formatted string)| `strfmt.DateTime` |  | | The UTC date and timestamp when had the last heartbeat. | `2020-05-11 17:21:34` |
 | host | hostname (formatted string)| `strfmt.Hostname` |  | | Hostname of the computer the service is running. | `example.host` |
 | id | string| `string` |  | | ID of the RPC service. | `andromeda-agent-fbb49979-03f5-4a97-a334-1fd2c9f61e7e` |
-| metadata | [any](#any)| `any` |  | |  |  |
+| metadata | [any](#model-any)| `any` |  | |  |  |
 | provider | string| `string` |  | | Provider this service supports. | `akamai` |
 | rpc_address | string| `string` |  | | RPC Endpoint Address. | `_INBOX.VEfFxcAzZQ9iM9vwGH49It` |
 | type | string| `string` |  | | Type of service. | `healthcheck` |
